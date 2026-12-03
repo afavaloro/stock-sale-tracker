@@ -1,24 +1,24 @@
 {
  "summary": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "start_date": "2026-11-20",
   "fixed": {
    "start": 100000.0,
-   "value": 101656.96,
+   "value": 101995.22,
    "cash": 67394.79,
-   "return_pct": 1.66,
+   "return_pct": 2.0,
    "bench": {
     "STW.AX": {
-     "value": 105438.74,
-     "return_pct": 5.44
+     "value": 106191.58,
+     "return_pct": 6.19
     },
     "SFY.AX": {
-     "value": 104896.67,
-     "return_pct": 4.9
+     "value": 105686.45,
+     "return_pct": 5.69
     },
     "ISO.AX": {
-     "value": 106531.53,
-     "return_pct": 6.53
+     "value": 107657.66,
+     "return_pct": 7.66
     }
    },
    "positions": [
@@ -26,105 +26,105 @@
      "ticker": "CYL.AX",
      "date": "2026-11-30",
      "buy": 4.18,
-     "now": 4.28,
-     "value": 2579.17,
-     "pct": 2.39
+     "now": 4.49,
+     "value": 2705.72,
+     "pct": 7.42
     },
     {
      "ticker": "AAI.AX",
      "date": "2026-11-30",
      "buy": 55.15,
-     "now": 56.9,
-     "value": 2598.84,
-     "pct": 3.17
+     "now": 57.1,
+     "value": 2607.97,
+     "pct": 3.54
     },
     {
      "ticker": "MIN.AX",
      "date": "2026-11-30",
      "buy": 40.7,
-     "now": 41.76,
-     "value": 2584.51,
-     "pct": 2.6
+     "now": 42.83,
+     "value": 2650.73,
+     "pct": 5.23
     },
     {
      "ticker": "FMG.AX",
      "date": "2026-11-30",
      "buy": 14.27,
-     "now": 14.48,
-     "value": 2556.86,
-     "pct": 1.51
+     "now": 14.8,
+     "value": 2612.46,
+     "pct": 3.71
     },
     {
      "ticker": "RRL.AX",
      "date": "2026-11-30",
      "buy": 6.42,
-     "now": 6.5,
-     "value": 2550.3,
-     "pct": 1.25
+     "now": 6.55,
+     "value": 2569.91,
+     "pct": 2.02
     },
     {
      "ticker": "ARB.AX",
      "date": "2026-11-24",
      "buy": 17.53,
-     "now": 18.68,
-     "value": 2666.95,
-     "pct": 6.56
+     "now": 17.76,
+     "value": 2535.6,
+     "pct": 1.31
     },
     {
      "ticker": "GGP.AX",
      "date": "2026-11-24",
      "buy": 9.18,
-     "now": 9.93,
-     "value": 2707.24,
-     "pct": 8.17
+     "now": 10.16,
+     "value": 2769.95,
+     "pct": 10.68
     },
     {
      "ticker": "RSG.AX",
      "date": "2026-11-24",
      "buy": 1.07,
-     "now": 1.2,
-     "value": 2799.83,
-     "pct": 11.87
+     "now": 1.22,
+     "value": 2841.93,
+     "pct": 13.55
     },
     {
      "ticker": "WGX.AX",
      "date": "2026-11-24",
      "buy": 5.16,
-     "now": 5.8,
-     "value": 2815.61,
-     "pct": 12.5
+     "now": 5.88,
+     "value": 2851.99,
+     "pct": 13.95
     },
     {
      "ticker": "EBO.AX",
      "date": "2026-11-23",
      "buy": 17.28,
-     "now": 18.28,
-     "value": 2644.25,
-     "pct": 5.79
+     "now": 17.95,
+     "value": 2596.51,
+     "pct": 3.88
     },
     {
      "ticker": "360.AX",
      "date": "2026-11-20",
      "buy": 20.6,
-     "now": 20.26,
-     "value": 2459.34,
-     "pct": -1.63
+     "now": 21.2,
+     "value": 2572.82,
+     "pct": 2.91
     },
     {
      "ticker": "HVN.AX",
      "date": "2026-11-20",
      "buy": 4.28,
      "now": 4.12,
-     "value": 2409.46,
-     "pct": -3.62
+     "value": 2406.54,
+     "pct": -3.74
     },
     {
      "ticker": "ALK.AX",
      "date": "2026-11-20",
      "buy": 1.52,
-     "now": 1.76,
-     "value": 2889.8,
-     "pct": 15.59
+     "now": 1.75,
+     "value": 2878.29,
+     "pct": 15.13
     }
    ],
    "buys": 13,
@@ -133,21 +133,21 @@
   },
   "rules": {
    "start": 100000.0,
-   "value": 109033.37,
+   "value": 109946.65,
    "cash": 6669.52,
-   "return_pct": 9.03,
+   "return_pct": 9.95,
    "bench": {
     "STW.AX": {
-     "value": 105438.74,
-     "return_pct": 5.44
+     "value": 106191.58,
+     "return_pct": 6.19
     },
     "SFY.AX": {
-     "value": 104896.67,
-     "return_pct": 4.9
+     "value": 105686.45,
+     "return_pct": 5.69
     },
     "ISO.AX": {
-     "value": 106531.53,
-     "return_pct": 6.53
+     "value": 107657.66,
+     "return_pct": 7.66
     }
    },
    "positions": [
@@ -155,137 +155,137 @@
      "ticker": "GQG.AX",
      "date": "2026-11-20",
      "buy": 0.55,
-     "now": 0.57,
-     "value": 5154.55,
-     "pct": 3.09
+     "now": 0.56,
+     "value": 5045.45,
+     "pct": 0.91
     },
     {
      "ticker": "CYL.AX",
      "date": "2026-11-20",
      "buy": 3.68,
-     "now": 4.28,
-     "value": 5815.22,
-     "pct": 16.3
+     "now": 4.49,
+     "value": 6100.54,
+     "pct": 22.01
     },
     {
      "ticker": "AAI.AX",
      "date": "2026-11-20",
      "buy": 52.3,
-     "now": 56.9,
-     "value": 5439.77,
-     "pct": 8.8
+     "now": 57.1,
+     "value": 5458.89,
+     "pct": 9.18
     },
     {
      "ticker": "APE.AX",
      "date": "2026-11-20",
      "buy": 14.4,
-     "now": 13.73,
-     "value": 4767.36,
-     "pct": -4.65
+     "now": 13.64,
+     "value": 4736.11,
+     "pct": -5.28
     },
     {
      "ticker": "360.AX",
      "date": "2026-11-20",
      "buy": 20.6,
-     "now": 20.26,
-     "value": 4918.69,
-     "pct": -1.63
+     "now": 21.2,
+     "value": 5145.63,
+     "pct": 2.91
     },
     {
      "ticker": "ARB.AX",
      "date": "2026-11-20",
      "buy": 17.17,
-     "now": 18.68,
-     "value": 5439.72,
-     "pct": 8.79
+     "now": 17.76,
+     "value": 5171.81,
+     "pct": 3.44
     },
     {
      "ticker": "MIN.AX",
      "date": "2026-11-20",
      "buy": 38.69,
-     "now": 41.76,
-     "value": 5396.74,
-     "pct": 7.93
+     "now": 42.83,
+     "value": 5535.02,
+     "pct": 10.7
     },
     {
      "ticker": "GGP.AX",
      "date": "2026-11-20",
      "buy": 8.58,
-     "now": 9.93,
-     "value": 5786.71,
-     "pct": 15.73
+     "now": 10.16,
+     "value": 5920.75,
+     "pct": 18.41
     },
     {
      "ticker": "FMG.AX",
      "date": "2026-11-20",
      "buy": 13.44,
-     "now": 14.48,
-     "value": 5388.76,
-     "pct": 7.78
+     "now": 14.8,
+     "value": 5505.95,
+     "pct": 10.12
     },
     {
      "ticker": "REG.AX",
      "date": "2026-11-20",
      "buy": 4.62,
-     "now": 4.78,
-     "value": 5173.16,
-     "pct": 3.46
+     "now": 4.81,
+     "value": 5205.63,
+     "pct": 4.11
     },
     {
      "ticker": "WGX.AX",
      "date": "2026-11-20",
      "buy": 4.86,
-     "now": 5.8,
-     "value": 5972.22,
-     "pct": 19.44
+     "now": 5.88,
+     "value": 6049.38,
+     "pct": 20.99
     },
     {
      "ticker": "HVN.AX",
      "date": "2026-11-20",
      "buy": 4.28,
      "now": 4.12,
-     "value": 4818.92,
-     "pct": -3.62
+     "value": 4813.08,
+     "pct": -3.74
     },
     {
      "ticker": "RRL.AX",
      "date": "2026-11-20",
      "buy": 5.77,
-     "now": 6.5,
-     "value": 5632.58,
-     "pct": 12.65
+     "now": 6.55,
+     "value": 5675.91,
+     "pct": 13.52
     },
     {
      "ticker": "RSG.AX",
      "date": "2026-11-20",
      "buy": 1.01,
-     "now": 1.2,
-     "value": 5896.55,
-     "pct": 17.93
+     "now": 1.22,
+     "value": 5985.22,
+     "pct": 19.7
     },
     {
      "ticker": "WHC.AX",
      "date": "2026-11-20",
      "buy": 6.68,
-     "now": 7.84,
-     "value": 5864.52,
-     "pct": 17.29
+     "now": 7.93,
+     "value": 5935.63,
+     "pct": 18.71
     },
     {
      "ticker": "A2M.AX",
      "date": "2026-11-20",
      "buy": 6.47,
-     "now": 5.78,
-     "value": 4466.77,
-     "pct": -10.66
+     "now": 5.79,
+     "value": 4474.5,
+     "pct": -10.51
     },
     {
      "ticker": "VNT.AX",
      "date": "2026-11-20",
      "buy": 4.6,
-     "now": 4.99,
-     "value": 5418.48,
-     "pct": 8.37
+     "now": 5.2,
+     "value": 5652.17,
+     "pct": 13.04
     },
     {
      "ticker": "FLT.AX",
@@ -299,9 +299,9 @@
      "ticker": "OBM.AX",
      "date": "2026-11-20",
      "buy": 1.18,
-     "now": 1.46,
-     "value": 6139.24,
-     "pct": 22.78
+     "now": 1.42,
+     "value": 5991.56,
+     "pct": 19.83
     }
    ],
    "buys": 20,
@@ -428,6 +428,21 @@
     "STW.AX": 105438.74,
     "SFY.AX": 104896.67,
     "ISO.AX": 106531.53
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "fixed_value": 101995.22,
+   "fixed_bench": {
+    "STW.AX": 106191.58,
+    "SFY.AX": 105686.45,
+    "ISO.AX": 107657.66
+   },
+   "rules_value": 109946.65,
+   "rules_bench": {
+    "STW.AX": 106191.58,
+    "SFY.AX": 105686.45,
+    "ISO.AX": 107657.66
    }
   }
  ],
