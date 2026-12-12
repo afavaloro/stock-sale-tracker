@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "market": "us",
  "market_name": "S&P 500",
  "currency": "US$",
- "generated": "2026-12-11T11:38+00:00",
+ "generated": "2026-12-12T11:55+00:00",
  "universe_size": 500,
  "rules": {
   "min_drop_pct": 20.0,
@@ -30,12 +30,12 @@
   "max_hold_days": 730
  },
  "counts": {
-  "drop": 188,
-  "below_sma": 233,
-  "cheap": 162,
-  "quality": 395
+  "drop": 189,
+  "below_sma": 245,
+  "cheap": 163,
+  "quality": 396
  },
- "a_picks": 9,
+ "a_picks": 14,
  "ranking": {
   "by": "chance of profit",
   "base_rate_pct": 61.4,
@@ -81,12 +81,12 @@
    "ticker": "FICO",
    "name": "Fair Isaac",
    "sector": "Information Technology",
-   "price": 624.11,
+   "price": 611.59,
    "high52": 1844.98,
-   "drop_pct": 66.2,
-   "sma200": 1021.15,
-   "pe": 17.7,
-   "sector_pe": 26.5,
+   "drop_pct": 66.9,
+   "sma200": 1017.27,
+   "pe": 16.8,
+   "sector_pe": 28.5,
    "fcf": 843796608.0,
    "checks": {
     "drop": true,
@@ -106,16 +106,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "NVDA",
-   "name": "Nvidia",
+   "ticker": "DELL",
+   "name": "Dell Technologies",
    "sector": "Information Technology",
-   "price": 125.57,
-   "high52": 238.86,
-   "drop_pct": 47.4,
-   "sma200": 199.98,
-   "pe": 13.5,
-   "sector_pe": 26.5,
-   "fcf": 98337628160.0,
+   "price": 300.8,
+   "high52": 587.59,
+   "drop_pct": 48.8,
+   "sma200": 362.45,
+   "pe": 12.7,
+   "sector_pe": 28.5,
+   "fcf": 5141374976.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -124,25 +124,25 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": false
+    "bounce": true
    },
-   "a_pick": false,
+   "a_pick": true,
    "win_chance": 67,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
   },
   {
-   "ticker": "GEV",
-   "name": "GE Vernova",
-   "sector": "Industrials",
-   "price": 691.76,
-   "high52": 1174.17,
-   "drop_pct": 41.1,
-   "sma200": 946.99,
-   "pe": 18.0,
-   "sector_pe": 24.9,
-   "fcf": 22098874368.0,
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "price": 127.53,
+   "high52": 238.86,
+   "drop_pct": 46.6,
+   "sma200": 199.7,
+   "pe": 13.7,
+   "sector_pe": 28.5,
+   "fcf": 98337628160.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -163,41 +163,13 @@
    "ticker": "WDC",
    "name": "Western Digital",
    "sector": "Information Technology",
-   "price": 296.74,
+   "price": 303.89,
    "high52": 745.59,
-   "drop_pct": 60.2,
-   "sma200": 423.53,
-   "pe": 10.4,
-   "sector_pe": 26.5,
+   "drop_pct": 59.2,
+   "sma200": 423.64,
+   "pe": 10.7,
+   "sector_pe": 28.5,
    "fcf": 2729499904.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true,
-    "recovery": false
-   },
-   "a_pick": false,
-   "win_chance": 66,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "sector": "Information Technology",
-   "price": 709.77,
-   "high52": 1213.18,
-   "drop_pct": 41.5,
-   "sma200": 790.81,
-   "pe": 9.5,
-   "sector_pe": 26.5,
-   "fcf": 29140250624.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -218,13 +190,67 @@
    "ticker": "HPE",
    "name": "Hewlett Packard Enterprise",
    "sector": "Information Technology",
-   "price": 43.76,
+   "price": 42.14,
    "high52": 73.2,
-   "drop_pct": 40.2,
-   "sma200": 43.93,
-   "pe": 14.3,
-   "sector_pe": 26.5,
+   "drop_pct": 42.4,
+   "sma200": 44.04,
+   "pe": 13.7,
+   "sector_pe": 28.5,
    "fcf": 4289999872.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 66,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "sector": "Industrials",
+   "price": 684.93,
+   "high52": 1174.17,
+   "drop_pct": 41.7,
+   "sma200": 946.04,
+   "pe": 18.0,
+   "sector_pe": 25.4,
+   "fcf": 22098874368.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 66,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "sector": "Information Technology",
+   "price": 756.75,
+   "high52": 1213.18,
+   "drop_pct": 37.6,
+   "sma200": 792.52,
+   "pe": 10.2,
+   "sector_pe": 28.5,
+   "fcf": 29140250624.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -245,12 +271,12 @@
    "ticker": "QCOM",
    "name": "Qualcomm",
    "sector": "Information Technology",
-   "price": 151.96,
+   "price": 155.65,
    "high52": 247.37,
-   "drop_pct": 38.6,
-   "sma200": 170.33,
-   "pe": 11.6,
-   "sector_pe": 26.5,
+   "drop_pct": 37.1,
+   "sma200": 170.39,
+   "pe": 11.9,
+   "sector_pe": 28.5,
    "fcf": 9107125248.0,
    "checks": {
     "drop": true,
@@ -272,40 +298,13 @@
    "ticker": "MGM",
    "name": "MGM Resorts",
    "sector": "Consumer Discretionary",
-   "price": 32.96,
+   "price": 33.26,
    "high52": 50.69,
-   "drop_pct": 35.0,
-   "sma200": 38.79,
-   "pe": 12.7,
-   "sector_pe": 20.2,
+   "drop_pct": 34.4,
+   "sma200": 38.77,
+   "pe": 12.8,
+   "sector_pe": 20.4,
    "fcf": 889266624.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 66,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "TPR",
-   "name": "Tapestry, Inc.",
-   "sector": "Consumer Discretionary",
-   "price": 119.97,
-   "high52": 163.58,
-   "drop_pct": 26.7,
-   "sma200": 134.46,
-   "pe": 15.4,
-   "sector_pe": 20.2,
-   "fcf": 1368075008.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -326,12 +325,12 @@
    "ticker": "EXPE",
    "name": "Expedia Group",
    "sector": "Consumer Discretionary",
-   "price": 248.29,
+   "price": 256.17,
    "high52": 337.97,
-   "drop_pct": 26.5,
-   "sma200": 260.21,
-   "pe": 14.6,
-   "sector_pe": 20.2,
+   "drop_pct": 24.2,
+   "sma200": 260.41,
+   "pe": 15.0,
+   "sector_pe": 20.4,
    "fcf": 2346500096.0,
    "checks": {
     "drop": true,
@@ -350,16 +349,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "T",
-   "name": "AT&T",
-   "sector": "Communication Services",
-   "price": 22.47,
-   "high52": 28.1,
-   "drop_pct": 20.0,
-   "sma200": 24.02,
-   "pe": 12.0,
-   "sector_pe": 16.4,
-   "fcf": 11961749504.0,
+   "ticker": "JBL",
+   "name": "Jabil",
+   "sector": "Information Technology",
+   "price": 233.01,
+   "high52": 385.43,
+   "drop_pct": 39.5,
+   "sma200": 306.55,
+   "pe": 23.9,
+   "sector_pe": 28.5,
+   "fcf": 1282875008.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -371,48 +370,21 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 66,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "DELL",
-   "name": "Dell Technologies",
-   "sector": "Information Technology",
-   "price": 329.99,
-   "high52": 587.59,
-   "drop_pct": 43.8,
-   "sma200": 361.55,
-   "pe": 13.6,
-   "sector_pe": 26.5,
-   "fcf": 5141374976.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": true,
    "win_chance": 65,
    "new_today": false,
-   "last_signal": "2026-11-20",
+   "last_signal": "2026-12-02",
    "a_bought_today": false
   },
   {
    "ticker": "LEN",
    "name": "Lennar",
    "sector": "Consumer Discretionary",
-   "price": 75.84,
+   "price": 75.91,
    "high52": 120.62,
    "drop_pct": 37.1,
-   "sma200": 85.99,
+   "sma200": 85.82,
    "pe": 14.5,
-   "sector_pe": 20.2,
+   "sector_pe": 20.4,
    "fcf": 1227246208.0,
    "checks": {
     "drop": true,
@@ -434,12 +406,12 @@
    "ticker": "PNR",
    "name": "Pentair",
    "sector": "Industrials",
-   "price": 68.21,
+   "price": 68.68,
    "high52": 106.7,
-   "drop_pct": 36.1,
-   "sma200": 71.09,
-   "pe": 18.6,
-   "sector_pe": 24.9,
+   "drop_pct": 35.6,
+   "sma200": 70.93,
+   "pe": 18.7,
+   "sector_pe": 25.4,
    "fcf": 519024992.0,
    "checks": {
     "drop": true,
@@ -458,43 +430,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "EME",
-   "name": "Emcor",
-   "sector": "Industrials",
-   "price": 631.23,
-   "high52": 942.76,
-   "drop_pct": 33.0,
-   "sma200": 767.42,
-   "pe": 18.3,
-   "sector_pe": 24.9,
-   "fcf": 1285164672.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 65,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "CRH",
-   "name": "CRH plc",
-   "sector": "Materials",
-   "price": 89.52,
-   "high52": 129.38,
-   "drop_pct": 30.8,
-   "sma200": 99.26,
-   "pe": 16.3,
-   "sector_pe": 21.6,
-   "fcf": 2278125056.0,
+   "ticker": "TPR",
+   "name": "Tapestry, Inc.",
+   "sector": "Consumer Discretionary",
+   "price": 120.92,
+   "high52": 163.58,
+   "drop_pct": 26.1,
+   "sma200": 134.27,
+   "pe": 15.5,
+   "sector_pe": 20.4,
+   "fcf": 1368075008.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -515,11 +460,11 @@
    "ticker": "ALGN",
    "name": "Align Technology",
    "sector": "Health Care",
-   "price": 144.96,
+   "price": 147.63,
    "high52": 197.51,
-   "drop_pct": 26.6,
-   "sma200": 166.62,
-   "pe": 21.1,
+   "drop_pct": 25.3,
+   "sma200": 166.42,
+   "pe": 21.5,
    "sector_pe": 31.0,
    "fcf": 573700352.0,
    "checks": {
@@ -542,12 +487,12 @@
    "ticker": "TWLO",
    "name": "Twilio",
    "sector": "Information Technology",
-   "price": 169.13,
+   "price": 165.49,
    "high52": 301.27,
-   "drop_pct": 43.9,
-   "sma200": 199.48,
-   "pe": 20.5,
-   "sector_pe": 26.5,
+   "drop_pct": 45.1,
+   "sma200": 199.71,
+   "pe": 20.1,
+   "sector_pe": 28.5,
    "fcf": 1077864576.0,
    "checks": {
     "drop": true,
@@ -572,9 +517,9 @@
    "price": 96.09,
    "high52": 143.88,
    "drop_pct": 33.2,
-   "sma200": 111.0,
-   "pe": 20.8,
-   "sector_pe": 24.9,
+   "sma200": 110.83,
+   "pe": 21.3,
+   "sector_pe": 25.4,
    "fcf": 1210375040.0,
    "checks": {
     "drop": true,
@@ -593,14 +538,68 @@
    "a_bought_today": false
   },
   {
+   "ticker": "EME",
+   "name": "Emcor",
+   "sector": "Industrials",
+   "price": 639.48,
+   "high52": 942.76,
+   "drop_pct": 32.2,
+   "sma200": 766.89,
+   "pe": 18.6,
+   "sector_pe": 25.4,
+   "fcf": 1285164672.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 64,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "CRH",
+   "name": "CRH plc",
+   "sector": "Materials",
+   "price": 90.43,
+   "high52": 129.38,
+   "drop_pct": 30.1,
+   "sma200": 99.11,
+   "pe": 17.2,
+   "sector_pe": 21.4,
+   "fcf": 2278125056.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 64,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
    "ticker": "CVS",
    "name": "CVS Health",
    "sector": "Health Care",
-   "price": 82.05,
+   "price": 80.16,
    "high52": 109.14,
-   "drop_pct": 24.8,
-   "sma200": 88.81,
-   "pe": 9.6,
+   "drop_pct": 26.6,
+   "sma200": 88.83,
+   "pe": 9.4,
    "sector_pe": 31.0,
    "fcf": 11826124800.0,
    "checks": {
@@ -620,16 +619,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "NEM",
-   "name": "Newmont",
-   "sector": "Materials",
-   "price": 107.53,
-   "high52": 134.51,
-   "drop_pct": 20.1,
-   "sma200": 110.44,
-   "pe": 12.6,
-   "sector_pe": 21.6,
-   "fcf": 9154124800.0,
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "sector": "Energy",
+   "price": 39.98,
+   "high52": 52.82,
+   "drop_pct": 24.3,
+   "sma200": 40.08,
+   "pe": 6.5,
+   "sector_pe": 13.5,
+   "fcf": 2110249984.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -638,9 +637,63 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": true
+    "bounce": false
    },
-   "a_pick": true,
+   "a_pick": false,
+   "win_chance": 64,
+   "new_today": true,
+   "last_signal": null,
+   "a_bought_today": false
+  },
+  {
+   "ticker": "CF",
+   "name": "CF Industries",
+   "sector": "Materials",
+   "price": 107.03,
+   "high52": 138.6,
+   "drop_pct": 22.8,
+   "sma200": 118.96,
+   "pe": 7.6,
+   "sector_pe": 21.4,
+   "fcf": 1589750016.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 64,
+   "new_today": true,
+   "last_signal": null,
+   "a_bought_today": false
+  },
+  {
+   "ticker": "DVN",
+   "name": "Devon Energy",
+   "sector": "Energy",
+   "price": 40.91,
+   "high52": 52.15,
+   "drop_pct": 21.6,
+   "sma200": 45.94,
+   "pe": 9.6,
+   "sector_pe": 13.5,
+   "fcf": 1330875008.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
    "win_chance": 64,
    "new_today": false,
    "last_signal": "2026-11-20",
@@ -650,12 +703,12 @@
    "ticker": "SNDK",
    "name": "Sandisk",
    "sector": "Information Technology",
-   "price": 85.43,
+   "price": 85.59,
    "high52": 291.88,
    "drop_pct": 70.7,
-   "sma200": 161.55,
-   "pe": 5.2,
-   "sector_pe": 26.5,
+   "sma200": 161.57,
+   "pe": 5.5,
+   "sector_pe": 28.5,
    "fcf": 11241124864.0,
    "checks": {
     "drop": true,
@@ -678,12 +731,12 @@
    "ticker": "DECK",
    "name": "Deckers Brands",
    "sector": "Consumer Discretionary",
-   "price": 74.63,
+   "price": 75.66,
    "high52": 120.94,
-   "drop_pct": 38.3,
-   "sma200": 95.41,
-   "pe": 9.9,
-   "sector_pe": 20.2,
+   "drop_pct": 37.4,
+   "sma200": 95.19,
+   "pe": 10.0,
+   "sector_pe": 20.4,
    "fcf": 815705728.0,
    "checks": {
     "drop": true,
@@ -705,12 +758,12 @@
    "ticker": "LII",
    "name": "Lennox International",
    "sector": "Industrials",
-   "price": 354.55,
+   "price": 358.58,
    "high52": 570.79,
-   "drop_pct": 37.9,
-   "sma200": 444.82,
-   "pe": 15.7,
-   "sector_pe": 24.9,
+   "drop_pct": 37.2,
+   "sma200": 443.92,
+   "pe": 16.2,
+   "sector_pe": 25.4,
    "fcf": 366750016.0,
    "checks": {
     "drop": true,
@@ -729,69 +782,15 @@
    "a_bought_today": false
   },
   {
-   "ticker": "ZTS",
-   "name": "Zoetis",
-   "sector": "Health Care",
-   "price": 81.82,
-   "high52": 128.76,
-   "drop_pct": 36.5,
-   "sma200": 86.49,
-   "pe": 13.9,
-   "sector_pe": 31.0,
-   "fcf": 2053124992.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 63,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "DVA",
-   "name": "DaVita",
-   "sector": "Health Care",
-   "price": 160.49,
-   "high52": 240.96,
-   "drop_pct": 33.4,
-   "sma200": 182.8,
-   "pe": 12.1,
-   "sector_pe": 31.0,
-   "fcf": 905084352.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 63,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
    "ticker": "HII",
    "name": "Huntington Ingalls Industries",
    "sector": "Industrials",
-   "price": 309.38,
+   "price": 308.67,
    "high52": 447.56,
-   "drop_pct": 30.9,
-   "sma200": 316.36,
-   "pe": 16.7,
-   "sector_pe": 24.9,
+   "drop_pct": 31.0,
+   "sma200": 315.73,
+   "pe": 16.6,
+   "sector_pe": 25.4,
    "fcf": 193375008.0,
    "checks": {
     "drop": true,
@@ -813,12 +812,12 @@
    "ticker": "BKNG",
    "name": "Booking Holdings",
    "sector": "Consumer Discretionary",
-   "price": 151.58,
-   "high52": 218.11,
-   "drop_pct": 30.5,
-   "sma200": 172.13,
-   "pe": 16.4,
-   "sector_pe": 20.2,
+   "price": 155.47,
+   "high52": 217.5,
+   "drop_pct": 28.5,
+   "sma200": 171.59,
+   "pe": 16.9,
+   "sector_pe": 20.4,
    "fcf": 7609124864.0,
    "checks": {
     "drop": true,
@@ -828,9 +827,36 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": false
+    "bounce": true
    },
-   "a_pick": false,
+   "a_pick": true,
+   "win_chance": 63,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "COO",
+   "name": "Cooper Companies (The)",
+   "sector": "Health Care",
+   "price": 60.74,
+   "high52": 84.32,
+   "drop_pct": 28.0,
+   "sma200": 65.91,
+   "pe": 19.3,
+   "sector_pe": 31.0,
+   "fcf": 240912496.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
    "win_chance": 63,
    "new_today": false,
    "last_signal": "2026-11-20",
@@ -840,12 +866,12 @@
    "ticker": "STLD",
    "name": "Steel Dynamics",
    "sector": "Materials",
-   "price": 212.94,
+   "price": 208.88,
    "high52": 281.45,
-   "drop_pct": 24.3,
-   "sma200": 228.52,
-   "pe": 15.5,
-   "sector_pe": 21.6,
+   "drop_pct": 25.8,
+   "sma200": 228.61,
+   "pe": 15.2,
+   "sector_pe": 21.4,
    "fcf": 429926752.0,
    "checks": {
     "drop": true,
@@ -867,12 +893,12 @@
    "ticker": "PCAR",
    "name": "Paccar",
    "sector": "Industrials",
-   "price": 106.75,
+   "price": 107.06,
    "high52": 137.39,
-   "drop_pct": 22.3,
-   "sma200": 116.96,
+   "drop_pct": 22.1,
+   "sma200": 116.88,
    "pe": 20.4,
-   "sector_pe": 24.9,
+   "sector_pe": 25.4,
    "fcf": 1735624960.0,
    "checks": {
     "drop": true,
@@ -891,43 +917,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "OTIS",
-   "name": "Otis Worldwide",
-   "sector": "Industrials",
-   "price": 71.72,
-   "high52": 91.97,
-   "drop_pct": 22.0,
-   "sma200": 73.78,
-   "pe": 17.8,
-   "sector_pe": 24.9,
-   "fcf": 1385124992.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 63,
-   "new_today": false,
-   "last_signal": "2026-12-08",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "BA",
-   "name": "Boeing",
-   "sector": "Industrials",
-   "price": 158.04,
-   "high52": 252.15,
-   "drop_pct": 37.3,
-   "sma200": 206.89,
-   "pe": 16.3,
-   "sector_pe": 24.9,
-   "fcf": 4723874816.0,
+   "ticker": "ZTS",
+   "name": "Zoetis",
+   "sector": "Health Care",
+   "price": 81.4,
+   "high52": 128.76,
+   "drop_pct": 36.8,
+   "sma200": 86.26,
+   "pe": 13.8,
+   "sector_pe": 31.0,
+   "fcf": 2053124992.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -948,12 +947,12 @@
    "ticker": "NVR",
    "name": "NVR, Inc.",
    "sector": "Consumer Discretionary",
-   "price": 5353.89,
+   "price": 5318.78,
    "high52": 8097.25,
-   "drop_pct": 33.9,
-   "sma200": 6278.78,
-   "pe": 15.1,
-   "sector_pe": 20.2,
+   "drop_pct": 34.3,
+   "sma200": 6268.21,
+   "pe": 15.0,
+   "sector_pe": 20.4,
    "fcf": 706486656.0,
    "checks": {
     "drop": true,
@@ -972,16 +971,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "MKC",
-   "name": "McCormick & Company",
-   "sector": "Consumer Staples",
-   "price": 48.12,
-   "high52": 69.64,
-   "drop_pct": 30.9,
-   "sma200": 50.05,
-   "pe": 8.7,
-   "sector_pe": 20.9,
-   "fcf": 742000000.0,
+   "ticker": "DVA",
+   "name": "DaVita",
+   "sector": "Health Care",
+   "price": 160.51,
+   "high52": 240.96,
+   "drop_pct": 33.4,
+   "sma200": 182.84,
+   "pe": 12.1,
+   "sector_pe": 31.0,
+   "fcf": 905084352.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -990,25 +989,25 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": true
+    "bounce": false
    },
-   "a_pick": true,
+   "a_pick": false,
    "win_chance": 62,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
   },
   {
-   "ticker": "EQT",
-   "name": "EQT Corporation",
+   "ticker": "EXE",
+   "name": "Expand Energy",
    "sector": "Energy",
-   "price": 50.93,
-   "high52": 67.32,
-   "drop_pct": 24.3,
-   "sma200": 54.59,
-   "pe": 12.1,
-   "sector_pe": 14.2,
-   "fcf": 2391977472.0,
+   "price": 81.61,
+   "high52": 111.83,
+   "drop_pct": 27.0,
+   "sma200": 92.75,
+   "pe": 6.9,
+   "sector_pe": 13.5,
+   "fcf": 1366749952.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1017,25 +1016,25 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": true
+    "bounce": false
    },
-   "a_pick": true,
+   "a_pick": false,
    "win_chance": 62,
    "new_today": false,
-   "last_signal": "2026-12-04",
+   "last_signal": "2026-11-20",
    "a_bought_today": false
   },
   {
-   "ticker": "GL",
-   "name": "Globe Life",
-   "sector": "Financials",
-   "price": 147.82,
-   "high52": 185.65,
-   "drop_pct": 20.4,
-   "sma200": 161.35,
-   "pe": 9.9,
-   "sector_pe": 13.7,
-   "fcf": 1490551680.0,
+   "ticker": "OXY",
+   "name": "Occidental Petroleum",
+   "sector": "Energy",
+   "price": 50.11,
+   "high52": 65.3,
+   "drop_pct": 23.3,
+   "sma200": 56.83,
+   "pe": 11.2,
+   "sector_pe": 13.5,
+   "fcf": 4909374976.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1053,15 +1052,96 @@
    "a_bought_today": false
   },
   {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "sector": "Industrials",
+   "price": 70.95,
+   "high52": 91.97,
+   "drop_pct": 22.9,
+   "sma200": 73.68,
+   "pe": 17.6,
+   "sector_pe": 25.4,
+   "fcf": 1385124992.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 62,
+   "new_today": false,
+   "last_signal": "2026-12-08",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "UNH",
+   "name": "UnitedHealth Group",
+   "sector": "Health Care",
+   "price": 341.69,
+   "high52": 430.9,
+   "drop_pct": 20.7,
+   "sma200": 368.75,
+   "pe": 19.5,
+   "sector_pe": 31.0,
+   "fcf": 26501249024.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 62,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "GL",
+   "name": "Globe Life",
+   "sector": "Financials",
+   "price": 147.35,
+   "high52": 185.65,
+   "drop_pct": 20.6,
+   "sma200": 161.36,
+   "pe": 9.9,
+   "sector_pe": 13.5,
+   "fcf": 1490551680.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 62,
+   "new_today": false,
+   "last_signal": "2026-12-10",
+   "a_bought_today": false
+  },
+  {
    "ticker": "LULU",
    "name": "Lululemon Athletica",
    "sector": "Consumer Discretionary",
-   "price": 94.18,
+   "price": 95.68,
    "high52": 215.88,
-   "drop_pct": 56.4,
-   "sma200": 123.03,
-   "pe": 8.3,
-   "sector_pe": 20.2,
+   "drop_pct": 55.7,
+   "sma200": 122.58,
+   "pe": 8.5,
+   "sector_pe": 20.4,
    "fcf": 1069660480.0,
    "checks": {
     "drop": true,
@@ -1080,16 +1160,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "EXE",
-   "name": "Expand Energy",
-   "sector": "Energy",
-   "price": 84.66,
-   "high52": 113.93,
-   "drop_pct": 25.7,
-   "sma200": 92.86,
-   "pe": 7.2,
-   "sector_pe": 14.2,
-   "fcf": 1366749952.0,
+   "ticker": "BA",
+   "name": "Boeing",
+   "sector": "Industrials",
+   "price": 159.87,
+   "high52": 252.15,
+   "drop_pct": 36.6,
+   "sma200": 206.54,
+   "pe": 16.5,
+   "sector_pe": 25.4,
+   "fcf": 4723874816.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1107,15 +1187,96 @@
    "a_bought_today": false
   },
   {
+   "ticker": "MKC",
+   "name": "McCormick & Company",
+   "sector": "Consumer Staples",
+   "price": 48.46,
+   "high52": 69.64,
+   "drop_pct": 30.4,
+   "sma200": 49.95,
+   "pe": 8.8,
+   "sector_pe": 20.9,
+   "fcf": 742000000.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 61,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "sector": "Financials",
+   "price": 89.64,
+   "high52": 117.59,
+   "drop_pct": 23.8,
+   "sma200": 104.38,
+   "pe": 10.0,
+   "sector_pe": 13.5,
+   "fcf": 1737449984.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 61,
+   "new_today": true,
+   "last_signal": null,
+   "a_bought_today": false
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "sector": "Information Technology",
+   "price": 439.91,
+   "high52": 554.73,
+   "drop_pct": 20.7,
+   "sma200": 447.12,
+   "pe": 23.0,
+   "sector_pe": 28.5,
+   "fcf": 2994125056.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 61,
+   "new_today": true,
+   "last_signal": null,
+   "a_bought_today": false
+  },
+  {
    "ticker": "FIS",
    "name": "Fidelity National Information Services",
    "sector": "Financials",
-   "price": 23.32,
+   "price": 22.91,
    "high52": 65.45,
-   "drop_pct": 64.4,
-   "sma200": 39.63,
-   "pe": 3.5,
-   "sector_pe": 13.7,
+   "drop_pct": 65.0,
+   "sma200": 39.5,
+   "pe": 3.4,
+   "sector_pe": 13.5,
    "fcf": 2316499968.0,
    "checks": {
     "drop": true,
@@ -1138,12 +1299,12 @@
    "ticker": "FSLR",
    "name": "First Solar",
    "sector": "Information Technology",
-   "price": 140.74,
+   "price": 144.56,
    "high52": 318.25,
-   "drop_pct": 55.8,
-   "sma200": 205.87,
-   "pe": 8.1,
-   "sector_pe": 26.5,
+   "drop_pct": 54.6,
+   "sma200": 205.59,
+   "pe": 8.4,
+   "sector_pe": 28.5,
    "fcf": 687752768.0,
    "checks": {
     "drop": true,
@@ -1153,9 +1314,9 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": false
+    "bounce": true
    },
-   "a_pick": false,
+   "a_pick": true,
    "win_chance": 60,
    "new_today": false,
    "last_signal": "2026-11-20",
@@ -1165,12 +1326,12 @@
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
    "sector": "Industrials",
-   "price": 530.2,
+   "price": 530.0,
    "high52": 1060.41,
    "drop_pct": 50.0,
-   "sma200": 788.95,
+   "sma200": 787.86,
    "pe": 20.8,
-   "sector_pe": 24.9,
+   "sector_pe": 25.4,
    "fcf": 3973250048.0,
    "checks": {
     "drop": true,
@@ -1192,12 +1353,12 @@
    "ticker": "LVS",
    "name": "Las Vegas Sands",
    "sector": "Consumer Discretionary",
-   "price": 36.91,
+   "price": 37.85,
    "high52": 65.62,
-   "drop_pct": 43.8,
-   "sma200": 45.77,
-   "pe": 15.2,
-   "sector_pe": 20.2,
+   "drop_pct": 42.3,
+   "sma200": 45.68,
+   "pe": 15.6,
+   "sector_pe": 20.4,
    "fcf": 2107374976.0,
    "checks": {
     "drop": true,
@@ -1207,91 +1368,10 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": false
+    "bounce": true
    },
-   "a_pick": false,
+   "a_pick": true,
    "win_chance": 60,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "LYB",
-   "name": "LyondellBasell",
-   "sector": "Materials",
-   "price": 50.4,
-   "high52": 79.73,
-   "drop_pct": 36.8,
-   "sma200": 63.09,
-   "pe": 12.2,
-   "sector_pe": 21.6,
-   "fcf": 1778625024.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 60,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "INTU",
-   "name": "Intuit",
-   "sector": "Information Technology",
-   "price": 279.31,
-   "high52": 667.14,
-   "drop_pct": 58.1,
-   "sma200": 337.17,
-   "pe": 15.9,
-   "sector_pe": 26.5,
-   "fcf": 6919499776.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 59,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "PODD",
-   "name": "Insulet Corporation",
-   "sector": "Health Care",
-   "price": 133.89,
-   "high52": 299.17,
-   "drop_pct": 55.2,
-   "sma200": 162.73,
-   "pe": 21.4,
-   "sector_pe": 31.0,
-   "fcf": 113512496.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 59,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
@@ -1300,12 +1380,12 @@
    "ticker": "NKE",
    "name": "Nike, Inc.",
    "sector": "Consumer Discretionary",
-   "price": 34.09,
+   "price": 34.16,
    "high52": 65.29,
-   "drop_pct": 47.8,
-   "sma200": 41.37,
+   "drop_pct": 47.7,
+   "sma200": 41.23,
    "pe": 16.4,
-   "sector_pe": 20.2,
+   "sector_pe": 20.4,
    "fcf": 1766875008.0,
    "checks": {
     "drop": true,
@@ -1327,12 +1407,12 @@
    "ticker": "CMI",
    "name": "Cummins",
    "sector": "Industrials",
-   "price": 422.62,
+   "price": 425.55,
    "high52": 721.11,
-   "drop_pct": 41.4,
-   "sma200": 578.41,
-   "pe": 17.6,
-   "sector_pe": 24.9,
+   "drop_pct": 41.0,
+   "sma200": 577.63,
+   "pe": 17.8,
+   "sector_pe": 25.4,
    "fcf": 2342249984.0,
    "checks": {
     "drop": true,
@@ -1342,25 +1422,25 @@
    },
    "score": 4,
    "a_checks": {
-    "bounce": false
+    "bounce": true
    },
-   "a_pick": false,
+   "a_pick": true,
    "win_chance": 59,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
   },
   {
-   "ticker": "CRM",
-   "name": "Salesforce",
+   "ticker": "INTU",
+   "name": "Intuit",
    "sector": "Information Technology",
-   "price": 169.42,
-   "high52": 264.42,
-   "drop_pct": 35.9,
-   "sma200": 197.23,
-   "pe": 14.8,
-   "sector_pe": 26.5,
-   "fcf": 17157874688.0,
+   "price": 277.49,
+   "high52": 667.14,
+   "drop_pct": 58.4,
+   "sma200": 336.61,
+   "pe": 15.8,
+   "sector_pe": 28.5,
+   "fcf": 6919499776.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1372,22 +1452,76 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 59,
+   "win_chance": 58,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
   },
   {
-   "ticker": "BSX",
-   "name": "Boston Scientific",
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
    "sector": "Health Care",
-   "price": 42.72,
-   "high52": 98.65,
-   "drop_pct": 56.7,
-   "sma200": 51.08,
-   "pe": 18.6,
+   "price": 134.8,
+   "high52": 299.17,
+   "drop_pct": 54.9,
+   "sma200": 162.14,
+   "pe": 22.0,
    "sector_pe": 31.0,
-   "fcf": 2491875072.0,
+   "fcf": 113512496.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 58,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "LYB",
+   "name": "LyondellBasell",
+   "sector": "Materials",
+   "price": 47.41,
+   "high52": 79.73,
+   "drop_pct": 40.5,
+   "sma200": 63.06,
+   "pe": 11.5,
+   "sector_pe": 21.4,
+   "fcf": 1778625024.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 58,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "sector": "Information Technology",
+   "price": 164.55,
+   "high52": 264.42,
+   "drop_pct": 37.8,
+   "sma200": 197.06,
+   "pe": 14.4,
+   "sector_pe": 28.5,
+   "fcf": 17157874688.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1408,13 +1542,40 @@
    "ticker": "APTV",
    "name": "Aptiv",
    "sector": "Consumer Discretionary",
-   "price": 35.87,
+   "price": 36.34,
    "high52": 88.67,
-   "drop_pct": 59.5,
-   "sma200": 53.92,
-   "pe": 9.9,
-   "sector_pe": 20.2,
+   "drop_pct": 59.0,
+   "sma200": 53.71,
+   "pe": 10.2,
+   "sector_pe": 20.4,
    "fcf": 1552000000.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 57,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "BSX",
+   "name": "Boston Scientific",
+   "sector": "Health Care",
+   "price": 43.96,
+   "high52": 98.65,
+   "drop_pct": 55.4,
+   "sma200": 50.92,
+   "pe": 18.5,
+   "sector_pe": 31.0,
+   "fcf": 2491875072.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1437,12 +1598,12 @@
    "ticker": "RDDT",
    "name": "Reddit",
    "sector": "Communication Services",
-   "price": 93.52,
+   "price": 94.78,
    "high52": 258.93,
-   "drop_pct": 63.9,
-   "sma200": 148.69,
-   "pe": 19.1,
-   "sector_pe": 16.4,
+   "drop_pct": 63.4,
+   "sma200": 148.41,
+   "pe": 19.3,
+   "sector_pe": 16.5,
    "fcf": 811615232.0,
    "checks": {
     "drop": true,
@@ -1462,12 +1623,12 @@
    "ticker": "ALB",
    "name": "Albemarle Corporation",
    "sector": "Materials",
-   "price": 78.16,
+   "price": 78.61,
    "high52": 214.35,
-   "drop_pct": 63.5,
-   "sma200": 137.25,
-   "pe": 19.9,
-   "sector_pe": 21.6,
+   "drop_pct": 63.3,
+   "sma200": 136.73,
+   "pe": 18.9,
+   "sector_pe": 21.4,
    "fcf": 1250136064.0,
    "checks": {
     "drop": true,
@@ -1487,13 +1648,13 @@
    "ticker": "CIEN",
    "name": "Ciena",
    "sector": "Information Technology",
-   "price": 233.57,
+   "price": 243.01,
    "high52": 627.0,
-   "drop_pct": 62.7,
-   "sma200": 403.6,
-   "pe": 53.6,
-   "sector_pe": 26.5,
-   "fcf": 633368384.0,
+   "drop_pct": 61.2,
+   "sma200": 403.11,
+   "pe": 55.7,
+   "sector_pe": 28.5,
+   "fcf": 356370112.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1506,18 +1667,18 @@
     "recovery": false
    },
    "a_pick": false,
-   "win_chance": 71
+   "win_chance": 70
   },
   {
    "ticker": "ORCL",
    "name": "Oracle Corporation",
    "sector": "Information Technology",
-   "price": 96.76,
+   "price": 97.18,
    "high52": 246.38,
-   "drop_pct": 60.7,
-   "sma200": 149.15,
+   "drop_pct": 60.6,
+   "sma200": 148.9,
    "pe": 15.2,
-   "sector_pe": 26.5,
+   "sector_pe": 28.5,
    "fcf": -45853626368.0,
    "checks": {
     "drop": true,
@@ -1537,12 +1698,12 @@
    "ticker": "GLW",
    "name": "Corning Inc.",
    "sector": "Information Technology",
-   "price": 101.04,
+   "price": 101.88,
    "high52": 254.61,
-   "drop_pct": 60.3,
-   "sma200": 154.07,
-   "pe": 40.3,
-   "sector_pe": 26.5,
+   "drop_pct": 60.0,
+   "sma200": 153.83,
+   "pe": 41.2,
+   "sector_pe": 28.5,
    "fcf": 870124992.0,
    "checks": {
     "drop": true,
@@ -1552,70 +1713,21 @@
    },
    "score": 3,
    "a_checks": {
-    "bounce": true,
-    "recovery": false
+    "bounce": true
    },
    "a_pick": false,
-   "win_chance": 65
-  },
-  {
-   "ticker": "FLEX",
-   "name": "Flex Ltd.",
-   "sector": "Information Technology",
-   "price": 66.63,
-   "high52": 162.07,
-   "drop_pct": 58.9,
-   "sma200": 104.5,
-   "pe": 23.8,
-   "sector_pe": 26.5,
-   "fcf": 620374976.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 69
-  },
-  {
-   "ticker": "AMAT",
-   "name": "Applied Materials",
-   "sector": "Information Technology",
-   "price": 296.9,
-   "high52": 721.14,
-   "drop_pct": 58.8,
-   "sma200": 444.1,
-   "pe": 23.5,
-   "sector_pe": 26.5,
-   "fcf": 2520250112.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 65
+   "win_chance": 64
   },
   {
    "ticker": "LRCX",
    "name": "Lam Research",
    "sector": "Information Technology",
-   "price": 177.87,
+   "price": 182.15,
    "high52": 432.18,
-   "drop_pct": 58.8,
-   "sma200": 279.92,
-   "pe": 26.5,
-   "sector_pe": 26.5,
+   "drop_pct": 57.9,
+   "sma200": 279.64,
+   "pe": 27.1,
+   "sector_pe": 28.5,
    "fcf": 4548759552.0,
    "checks": {
     "drop": true,
@@ -1631,16 +1743,16 @@
    "win_chance": 66
   },
   {
-   "ticker": "TER",
-   "name": "Teradyne",
+   "ticker": "AMAT",
+   "name": "Applied Materials",
    "sector": "Information Technology",
-   "price": 211.44,
-   "high52": 483.35,
-   "drop_pct": 56.3,
-   "sma200": 343.32,
-   "pe": 24.3,
-   "sector_pe": 26.5,
-   "fcf": 600952640.0,
+   "price": 309.87,
+   "high52": 721.14,
+   "drop_pct": 57.0,
+   "sma200": 443.78,
+   "pe": 24.6,
+   "sector_pe": 28.5,
+   "fcf": 2520250112.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1652,18 +1764,18 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 67
+   "win_chance": 65
   },
   {
    "ticker": "SMCI",
    "name": "Supermicro",
    "sector": "Information Technology",
-   "price": 22.37,
+   "price": 21.58,
    "high52": 50.17,
-   "drop_pct": 55.4,
-   "sma200": 31.86,
-   "pe": 4.9,
-   "sector_pe": 26.5,
+   "drop_pct": 57.0,
+   "sma200": 31.8,
+   "pe": 4.6,
+   "sector_pe": 28.5,
    "fcf": -8191506944.0,
    "checks": {
     "drop": true,
@@ -1679,16 +1791,40 @@
    "win_chance": 65
   },
   {
-   "ticker": "KLAC",
-   "name": "KLA Corporation",
+   "ticker": "NOW",
+   "name": "ServiceNow",
    "sector": "Information Technology",
-   "price": 136.25,
-   "high52": 300.91,
-   "drop_pct": 54.7,
-   "sma200": 181.14,
-   "pe": 34.2,
-   "sector_pe": 26.5,
-   "fcf": 2816840192.0,
+   "price": 75.55,
+   "high52": 173.5,
+   "drop_pct": 56.5,
+   "sma200": 112.03,
+   "pe": 54.4,
+   "sector_pe": 28.5,
+   "fcf": 5754250240.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 60
+  },
+  {
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
+   "price": 70.91,
+   "high52": 162.07,
+   "drop_pct": 56.2,
+   "sma200": 104.53,
+   "pe": 25.3,
+   "sector_pe": 28.5,
+   "fcf": 620374976.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1700,18 +1836,18 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 65
+   "win_chance": 68
   },
   {
    "ticker": "VRT",
    "name": "Vertiv",
    "sector": "Industrials",
-   "price": 170.46,
+   "price": 172.29,
    "high52": 375.86,
-   "drop_pct": 54.6,
-   "sma200": 268.16,
-   "pe": 31.9,
-   "sector_pe": 24.9,
+   "drop_pct": 54.2,
+   "sma200": 267.72,
+   "pe": 32.2,
+   "sector_pe": 25.4,
    "fcf": 2962249984.0,
    "checks": {
     "drop": true,
@@ -1727,87 +1863,15 @@
    "win_chance": 69
   },
   {
-   "ticker": "MRVL",
-   "name": "Marvell Technology",
-   "sector": "Information Technology",
-   "price": 145.17,
-   "high52": 316.28,
-   "drop_pct": 54.1,
-   "sma200": 192.88,
-   "pe": 45.1,
-   "sector_pe": 26.5,
-   "fcf": 1574537472.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": false,
-   "win_chance": 63
-  },
-  {
-   "ticker": "ON",
-   "name": "ON Semiconductor",
-   "sector": "Information Technology",
-   "price": 61.67,
-   "high52": 133.93,
-   "drop_pct": 54.0,
-   "sma200": 82.68,
-   "pe": 37.2,
-   "sector_pe": 26.5,
-   "fcf": 1614162560.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 66
-  },
-  {
-   "ticker": "NOW",
-   "name": "ServiceNow",
-   "sector": "Information Technology",
-   "price": 79.95,
-   "high52": 173.5,
-   "drop_pct": 53.9,
-   "sma200": 112.2,
-   "pe": 57.5,
-   "sector_pe": 26.5,
-   "fcf": 5754250240.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 62
-  },
-  {
    "ticker": "STX",
    "name": "Seagate Technology",
    "sector": "Information Technology",
-   "price": 504.57,
+   "price": 509.54,
    "high52": 1092.38,
-   "drop_pct": 53.8,
-   "sma200": 709.85,
-   "pe": 26.5,
-   "sector_pe": 26.5,
+   "drop_pct": 53.4,
+   "sma200": 710.36,
+   "pe": 26.7,
+   "sector_pe": 28.5,
    "fcf": 2296750080.0,
    "checks": {
     "drop": true,
@@ -1823,15 +1887,135 @@
    "win_chance": 67
   },
   {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "price": 225.77,
+   "high52": 483.35,
+   "drop_pct": 53.3,
+   "sma200": 342.79,
+   "pe": 26.0,
+   "sector_pe": 28.5,
+   "fcf": 600952640.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": false,
+   "win_chance": 66
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "sector": "Information Technology",
+   "price": 148.86,
+   "high52": 316.28,
+   "drop_pct": 52.9,
+   "sma200": 193.23,
+   "pe": 93.0,
+   "sector_pe": 28.5,
+   "fcf": 1574537472.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": false,
+   "win_chance": 63
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA Corporation",
+   "sector": "Information Technology",
+   "price": 142.1,
+   "high52": 300.91,
+   "drop_pct": 52.8,
+   "sma200": 181.09,
+   "pe": 35.7,
+   "sector_pe": 28.5,
+   "fcf": 2816840192.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": false,
+   "win_chance": 64
+  },
+  {
+   "ticker": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "sector": "Energy",
+   "price": 254.99,
+   "high52": 536.9,
+   "drop_pct": 52.5,
+   "sma200": 383.23,
+   "pe": 30.5,
+   "sector_pe": 13.5,
+   "fcf": 81014624.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 60
+  },
+  {
+   "ticker": "ON",
+   "name": "ON Semiconductor",
+   "sector": "Information Technology",
+   "price": 63.77,
+   "high52": 133.93,
+   "drop_pct": 52.4,
+   "sma200": 82.66,
+   "pe": 37.7,
+   "sector_pe": 28.5,
+   "fcf": 1614162560.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 65
+  },
+  {
    "ticker": "CSGP",
    "name": "CoStar Group",
    "sector": "Real Estate",
-   "price": 32.17,
+   "price": 32.58,
    "high52": 68.23,
-   "drop_pct": 52.9,
-   "sma200": 33.37,
-   "pe": 74.8,
-   "sector_pe": 30.0,
+   "drop_pct": 52.2,
+   "sma200": 33.3,
+   "pe": 75.8,
+   "sector_pe": 30.5,
    "fcf": 442449984.0,
    "checks": {
     "drop": true,
@@ -1847,16 +2031,16 @@
    "win_chance": 62
   },
   {
-   "ticker": "TPL",
-   "name": "Texas Pacific Land Corporation",
-   "sector": "Energy",
-   "price": 267.78,
-   "high52": 536.9,
-   "drop_pct": 50.1,
-   "sma200": 384.5,
-   "pe": 32.1,
-   "sector_pe": 14.2,
-   "fcf": 81014624.0,
+   "ticker": "FIX",
+   "name": "Comfort Systems USA",
+   "sector": "Industrials",
+   "price": 1098.47,
+   "high52": 2063.66,
+   "drop_pct": 46.8,
+   "sma200": 1586.55,
+   "pe": 23.7,
+   "sector_pe": 25.4,
+   "fcf": 2128619008.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -1868,42 +2052,18 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 59
-  },
-  {
-   "ticker": "FIX",
-   "name": "Comfort Systems USA",
-   "sector": "Industrials",
-   "price": 1078.59,
-   "high52": 2063.66,
-   "drop_pct": 47.7,
-   "sma200": 1588.23,
-   "pe": 23.3,
-   "sector_pe": 24.9,
-   "fcf": 2128619008.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
    "win_chance": 68
   },
   {
    "ticker": "NRG",
    "name": "NRG Energy",
    "sector": "Utilities",
-   "price": 98.23,
+   "price": 96.77,
    "high52": 181.92,
-   "drop_pct": 46.0,
-   "sma200": 125.33,
-   "pe": 17.2,
-   "sector_pe": 19.3,
+   "drop_pct": 46.8,
+   "sma200": 124.92,
+   "pe": 16.9,
+   "sector_pe": 18.8,
    "fcf": 1384625024.0,
    "checks": {
     "drop": true,
@@ -1919,15 +2079,39 @@
    "win_chance": 66
   },
   {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "price": 165.35,
+   "high52": 293.26,
+   "drop_pct": 43.6,
+   "sma200": 206.6,
+   "pe": 229.7,
+   "sector_pe": 28.5,
+   "fcf": 1066487872.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": false,
+   "win_chance": 64
+  },
+  {
    "ticker": "NFLX",
    "name": "Netflix",
    "sector": "Communication Services",
-   "price": 59.99,
+   "price": 61.89,
    "high52": 107.79,
-   "drop_pct": 44.3,
-   "sma200": 78.69,
-   "pe": 17.3,
-   "sector_pe": 16.4,
+   "drop_pct": 42.6,
+   "sma200": 78.58,
+   "pe": 17.9,
+   "sector_pe": 16.5,
    "fcf": 25475807232.0,
    "checks": {
     "drop": true,
@@ -1940,42 +2124,18 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 59
-  },
-  {
-   "ticker": "MCHP",
-   "name": "Microchip Technology",
-   "sector": "Information Technology",
-   "price": 57.2,
-   "high52": 101.26,
-   "drop_pct": 43.5,
-   "sma200": 76.64,
-   "pe": 43.0,
-   "sector_pe": 26.5,
-   "fcf": 1538937472.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 66
+   "win_chance": 58
   },
   {
    "ticker": "ROL",
    "name": "Rollins, Inc.",
    "sector": "Industrials",
-   "price": 36.46,
+   "price": 37.26,
    "high52": 64.53,
-   "drop_pct": 43.5,
-   "sma200": 43.09,
-   "pe": 33.4,
-   "sector_pe": 24.9,
+   "drop_pct": 42.3,
+   "sma200": 42.98,
+   "pe": 34.2,
+   "sector_pe": 25.4,
    "fcf": 555143360.0,
    "checks": {
     "drop": true,
@@ -1994,12 +2154,12 @@
    "ticker": "ADBE",
    "name": "Adobe Inc.",
    "sector": "Information Technology",
-   "price": 204.02,
+   "price": 207.89,
    "high52": 357.53,
-   "drop_pct": 42.9,
-   "sma200": 243.84,
-   "pe": 11.2,
-   "sector_pe": 26.5,
+   "drop_pct": 41.9,
+   "sma200": 243.58,
+   "pe": 11.4,
+   "sector_pe": 28.5,
    "fcf": null,
    "checks": {
     "drop": true,
@@ -2012,19 +2172,19 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 60
+   "win_chance": 59
   },
   {
-   "ticker": "Q",
-   "name": "Qnity Electronics",
+   "ticker": "MCHP",
+   "name": "Microchip Technology",
    "sector": "Information Technology",
-   "price": 103.38,
-   "high52": 175.4,
-   "drop_pct": 41.1,
-   "sma200": 130.7,
-   "pe": 38.4,
-   "sector_pe": 26.5,
-   "fcf": 696124992.0,
+   "price": 59.5,
+   "high52": 101.26,
+   "drop_pct": 41.2,
+   "sma200": 76.57,
+   "pe": 43.1,
+   "sector_pe": 28.5,
+   "fcf": 1538937472.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -2033,27 +2193,27 @@
    },
    "score": 3,
    "a_checks": {
-    "bounce": false
+    "bounce": true
    },
    "a_pick": false,
-   "win_chance": 66
+   "win_chance": 65
   }
  ],
  "benchmarks": {
   "SPY": {
    "name": "S&P 500",
-   "price": 703.5,
-   "drop_pct": 9.7
+   "price": 705.29,
+   "drop_pct": 9.5
   },
   "QQQ": {
    "name": "Nasdaq-100",
-   "price": 632.6,
-   "drop_pct": 16.7
+   "price": 640.57,
+   "drop_pct": 15.7
   },
   "DIA": {
    "name": "Dow Jones",
-   "price": 491.58,
-   "drop_pct": 9.0
+   "price": 490.21,
+   "drop_pct": 9.3
   }
  }
 }
