@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "market": "asx",
  "market_name": "ASX 200",
  "currency": "A$",
- "generated": "2026-12-23T14:59+00:00",
- "universe_size": 190,
+ "generated": "2026-12-24T14:56+00:00",
+ "universe_size": 188,
  "rules": {
   "min_drop_pct": 20.0,
   "sma_days": 200,
@@ -30,12 +30,12 @@
   "max_hold_days": 730
  },
  "counts": {
-  "drop": 69,
+  "drop": 67,
   "below_sma": 70,
-  "cheap": 64,
-  "quality": 133
+  "cheap": 63,
+  "quality": 132
  },
- "a_picks": 12,
+ "a_picks": 14,
  "ranking": {
   "by": "chance of profit",
   "base_rate_pct": 57.3,
@@ -78,69 +78,15 @@
  },
  "on_sale": [
   {
-   "ticker": "REG.AX",
-   "name": "Regis Healthcare",
-   "sector": "Health Care",
-   "price": 5.3,
-   "high52": 6.89,
-   "drop_pct": 23.1,
-   "sma200": 5.56,
-   "pe": 29.4,
-   "sector_pe": 35.8,
-   "fcf": 348566496.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": true,
-   "win_chance": 56,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "FLT.AX",
-   "name": "Flight Centre Travel Group",
-   "sector": "Consumer Discretionary",
-   "price": 11.11,
-   "high52": 15.83,
-   "drop_pct": 29.8,
-   "sma200": 11.17,
-   "pe": 15.9,
-   "sector_pe": 22.3,
-   "fcf": 130659128.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": true,
-   "win_chance": 55,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
    "ticker": "RRL.AX",
    "name": "Regis Resources",
    "sector": "Materials",
-   "price": 6.63,
+   "price": 6.74,
    "high52": 9.35,
-   "drop_pct": 29.1,
+   "drop_pct": 27.9,
    "sma200": 6.75,
-   "pe": 7.1,
-   "sector_pe": 16.4,
+   "pe": 7.2,
+   "sector_pe": 16.5,
    "fcf": 709559488.0,
    "checks": {
     "drop": true,
@@ -162,13 +108,40 @@
    "ticker": "GGP.AX",
    "name": "Greatland Resources",
    "sector": "Materials",
-   "price": 11.0,
+   "price": 11.41,
    "high52": 15.23,
-   "drop_pct": 27.8,
+   "drop_pct": 25.1,
    "sma200": 11.64,
-   "pe": 8.7,
-   "sector_pe": 16.4,
+   "pe": 9.1,
+   "sector_pe": 16.5,
    "fcf": 503452000.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 55,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "REG.AX",
+   "name": "Regis Healthcare",
+   "sector": "Health Care",
+   "price": 5.3,
+   "high52": 6.89,
+   "drop_pct": 23.1,
+   "sma200": 5.56,
+   "pe": 29.4,
+   "sector_pe": 35.7,
+   "fcf": 348566496.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -189,12 +162,12 @@
    "ticker": "RIO.AX",
    "name": "Rio Tinto",
    "sector": "Materials",
-   "price": 147.82,
+   "price": 149.2,
    "high52": 191.26,
-   "drop_pct": 22.7,
-   "sma200": 163.92,
-   "pe": 13.6,
-   "sector_pe": 16.4,
+   "drop_pct": 22.0,
+   "sma200": 163.91,
+   "pe": 13.7,
+   "sector_pe": 16.5,
    "fcf": 3595500032.0,
    "checks": {
     "drop": true,
@@ -210,6 +183,87 @@
    "win_chance": 55,
    "new_today": false,
    "last_signal": "2026-11-23",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "JBH.AX",
+   "name": "JB Hi-Fi",
+   "sector": "Consumer Discretionary",
+   "price": 73.2,
+   "high52": 92.12,
+   "drop_pct": 20.5,
+   "sma200": 73.25,
+   "pe": 16.2,
+   "sector_pe": 22.3,
+   "fcf": 550600000.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 55,
+   "new_today": false,
+   "last_signal": "2026-12-07",
+   "a_bought_today": true
+  },
+  {
+   "ticker": "FLT.AX",
+   "name": "Flight Centre Travel Group",
+   "sector": "Consumer Discretionary",
+   "price": 11.1,
+   "high52": 15.83,
+   "drop_pct": 29.9,
+   "sma200": 11.17,
+   "pe": 16.1,
+   "sector_pe": 22.3,
+   "fcf": 130659128.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 54,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "FMG.AX",
+   "name": "Fortescue",
+   "sector": "Materials",
+   "price": 14.4,
+   "high52": 22.39,
+   "drop_pct": 35.7,
+   "sma200": 17.55,
+   "pe": 10.5,
+   "sector_pe": 16.5,
+   "fcf": 3169250048.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 53,
+   "new_today": false,
+   "last_signal": "2026-11-20",
    "a_bought_today": false
   },
   {
@@ -234,130 +288,22 @@
     "bounce": true
    },
    "a_pick": true,
-   "win_chance": 54,
+   "win_chance": 53,
    "new_today": false,
    "last_signal": "2026-12-11",
-   "a_bought_today": true
+   "a_bought_today": false
   },
   {
    "ticker": "HVN.AX",
    "name": "Harvey Norman",
    "sector": "Consumer Discretionary",
-   "price": 3.94,
-   "high52": 6.62,
-   "drop_pct": 40.5,
-   "sma200": 4.37,
-   "pe": 9.4,
+   "price": 3.97,
+   "high52": 6.59,
+   "drop_pct": 39.7,
+   "sma200": 4.36,
+   "pe": 9.5,
    "sector_pe": 22.3,
    "fcf": 544032768.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 53,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "FMG.AX",
-   "name": "Fortescue",
-   "sector": "Materials",
-   "price": 13.52,
-   "high52": 22.39,
-   "drop_pct": 39.6,
-   "sma200": 17.58,
-   "pe": 9.9,
-   "sector_pe": 16.4,
-   "fcf": 3169250048.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 53,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "MIN.AX",
-   "name": "Mineral Resources",
-   "sector": "Materials",
-   "price": 44.5,
-   "high52": 73.35,
-   "drop_pct": 39.3,
-   "sma200": 56.09,
-   "pe": 8.3,
-   "sector_pe": 16.4,
-   "fcf": 540750016.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": true,
-   "win_chance": 53,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "360.AX",
-   "name": "Life360",
-   "sector": "Information Technology",
-   "price": 20.85,
-   "high52": 33.79,
-   "drop_pct": 38.3,
-   "sma200": 21.3,
-   "pe": 23.2,
-   "sector_pe": 69.3,
-   "fcf": 80820752.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": true,
-   "win_chance": 53,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "AAI.AX",
-   "name": "Alcoa",
-   "sector": "Materials",
-   "price": 55.77,
-   "high52": 116.46,
-   "drop_pct": 52.1,
-   "sma200": 73.81,
-   "pe": 6.7,
-   "sector_pe": 16.4,
-   "fcf": 918625024.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -375,16 +321,43 @@
    "a_bought_today": false
   },
   {
-   "ticker": "A2M.AX",
-   "name": "a2 Milk Company",
-   "sector": "Consumer Staples",
-   "price": 6.01,
-   "high52": 9.39,
-   "drop_pct": 36.0,
-   "sma200": 6.72,
-   "pe": 24.0,
-   "sector_pe": 33.9,
-   "fcf": 339833504.0,
+   "ticker": "MIN.AX",
+   "name": "Mineral Resources",
+   "sector": "Materials",
+   "price": 44.43,
+   "high52": 73.35,
+   "drop_pct": 39.4,
+   "sma200": 56.04,
+   "pe": 8.3,
+   "sector_pe": 16.5,
+   "fcf": 540750016.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 52,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
+   "ticker": "360.AX",
+   "name": "Life360",
+   "sector": "Information Technology",
+   "price": 20.74,
+   "high52": 33.79,
+   "drop_pct": 38.6,
+   "sma200": 21.31,
+   "pe": 23.0,
+   "sector_pe": 69.0,
+   "fcf": 80820752.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -405,12 +378,12 @@
    "ticker": "ALQ.AX",
    "name": "ALS",
    "sector": "Industrials",
-   "price": 17.03,
+   "price": 16.77,
    "high52": 25.42,
-   "drop_pct": 33.0,
-   "sma200": 20.92,
-   "pe": 18.1,
-   "sector_pe": 23.4,
+   "drop_pct": 34.0,
+   "sma200": 20.91,
+   "pe": 17.8,
+   "sector_pe": 23.5,
    "fcf": 277524992.0,
    "checks": {
     "drop": true,
@@ -429,15 +402,42 @@
    "a_bought_today": false
   },
   {
+   "ticker": "AAI.AX",
+   "name": "Alcoa",
+   "sector": "Materials",
+   "price": 55.9,
+   "high52": 116.46,
+   "drop_pct": 52.0,
+   "sma200": 73.64,
+   "pe": 6.7,
+   "sector_pe": 16.5,
+   "fcf": 918625024.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 51,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
    "ticker": "CYL.AX",
    "name": "Catalyst Metals",
    "sector": "Materials",
-   "price": 4.78,
+   "price": 4.98,
    "high52": 9.64,
-   "drop_pct": 50.4,
+   "drop_pct": 48.3,
    "sma200": 5.6,
-   "pe": 7.5,
-   "sector_pe": 16.4,
+   "pe": 7.8,
+   "sector_pe": 16.5,
    "fcf": 14133625.0,
    "checks": {
     "drop": true,
@@ -456,16 +456,16 @@
    "a_bought_today": false
   },
   {
-   "ticker": "APE.AX",
-   "name": "Eagers Automotive",
-   "sector": "Consumer Discretionary",
-   "price": 15.62,
-   "high52": 28.09,
-   "drop_pct": 44.4,
-   "sma200": 20.18,
-   "pe": 18.2,
-   "sector_pe": 22.3,
-   "fcf": 98315376.0,
+   "ticker": "A2M.AX",
+   "name": "a2 Milk Company",
+   "sector": "Consumer Staples",
+   "price": 5.94,
+   "high52": 9.39,
+   "drop_pct": 36.8,
+   "sma200": 6.7,
+   "pe": 23.8,
+   "sector_pe": 34.0,
+   "fcf": 339833504.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -486,12 +486,12 @@
    "ticker": "VEA.AX",
    "name": "Viva Energy",
    "sector": "Energy",
-   "price": 2.24,
+   "price": 2.25,
    "high52": 3.24,
-   "drop_pct": 30.9,
+   "drop_pct": 30.6,
    "sma200": 2.55,
-   "pe": 17.2,
-   "sector_pe": 20.5,
+   "pe": 17.3,
+   "sector_pe": 20.6,
    "fcf": 536137504.0,
    "checks": {
     "drop": true,
@@ -507,17 +507,44 @@
    "win_chance": 51,
    "new_today": false,
    "last_signal": "2026-12-16",
-   "a_bought_today": true
+   "a_bought_today": false
+  },
+  {
+   "ticker": "APE.AX",
+   "name": "Eagers Automotive",
+   "sector": "Consumer Discretionary",
+   "price": 15.68,
+   "high52": 28.09,
+   "drop_pct": 44.2,
+   "sma200": 20.16,
+   "pe": 18.2,
+   "sector_pe": 22.3,
+   "fcf": 98315376.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 50,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
   },
   {
    "ticker": "GQG.AX",
    "name": "GQG Partners",
    "sector": "Financials",
-   "price": 0.46,
+   "price": 0.47,
    "high52": 1.75,
-   "drop_pct": 74.0,
-   "sma200": 1.19,
-   "pe": 1.9,
+   "drop_pct": 73.2,
+   "sma200": 1.18,
+   "pe": 2.0,
    "sector_pe": 19.4,
    "fcf": 404581760.0,
    "checks": {
@@ -532,7 +559,7 @@
     "recovery": false
    },
    "a_pick": false,
-   "win_chance": 41,
+   "win_chance": 40,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
@@ -543,12 +570,12 @@
    "ticker": "TUA.AX",
    "name": "Tuas",
    "sector": "Communication Services",
-   "price": 1.72,
+   "price": 1.74,
    "high52": 7.64,
-   "drop_pct": 77.5,
-   "sma200": 2.83,
-   "pe": 34.4,
-   "sector_pe": 34.2,
+   "drop_pct": 77.3,
+   "sma200": 2.8,
+   "pe": 34.7,
+   "sector_pe": 34.3,
    "fcf": 51997124.0,
    "checks": {
     "drop": true,
@@ -562,18 +589,18 @@
     "recovery": true
    },
    "a_pick": false,
-   "win_chance": 49
+   "win_chance": 48
   },
   {
    "ticker": "PLS.AX",
    "name": "PLS Group",
    "sector": "Materials",
-   "price": 2.82,
+   "price": 2.84,
    "high52": 6.68,
-   "drop_pct": 57.8,
-   "sma200": 4.47,
-   "pe": 17.6,
-   "sector_pe": 16.4,
+   "drop_pct": 57.5,
+   "sma200": 4.46,
+   "pe": 17.7,
+   "sector_pe": 16.5,
    "fcf": 800153600.0,
    "checks": {
     "drop": true,
@@ -592,11 +619,11 @@
    "ticker": "PXA.AX",
    "name": "Pexa Group",
    "sector": "Real Estate",
-   "price": 7.15,
+   "price": 7.14,
    "high52": 15.92,
-   "drop_pct": 55.1,
-   "sma200": 9.07,
-   "pe": 65.0,
+   "drop_pct": 55.2,
+   "sma200": 9.03,
+   "pe": 64.9,
    "sector_pe": 10.8,
    "fcf": 77388496.0,
    "checks": {
@@ -610,18 +637,18 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 51
+   "win_chance": 50
   },
   {
    "ticker": "SNZ.AX",
    "name": "Summerset Group Holdings",
    "sector": "Health Care",
-   "price": 5.1,
+   "price": 4.84,
    "high52": 10.6,
-   "drop_pct": 51.9,
-   "sma200": 6.31,
-   "pe": 4.7,
-   "sector_pe": 35.8,
+   "drop_pct": 54.3,
+   "sma200": 6.3,
+   "pe": 4.5,
+   "sector_pe": 35.7,
    "fcf": -277291840.0,
    "checks": {
     "drop": true,
@@ -631,21 +658,21 @@
    },
    "score": 3,
    "a_checks": {
-    "bounce": true
+    "bounce": false
    },
    "a_pick": false,
-   "win_chance": 51
+   "win_chance": 50
   },
   {
    "ticker": "ZIM.AX",
    "name": "Zimplats Holdings",
    "sector": "Materials",
-   "price": 12.8,
+   "price": 12.78,
    "high52": 24.52,
-   "drop_pct": 47.8,
-   "sma200": 15.07,
+   "drop_pct": 47.9,
+   "sma200": 15.05,
    "pe": 3.4,
-   "sector_pe": 16.4,
+   "sector_pe": 16.5,
    "fcf": -4707750.0,
    "checks": {
     "drop": true,
@@ -664,12 +691,12 @@
    "ticker": "IGO.AX",
    "name": "IGO",
    "sector": "Materials",
-   "price": 5.24,
+   "price": 5.2,
    "high52": 9.97,
-   "drop_pct": 47.4,
-   "sma200": 7.03,
-   "pe": 27.6,
-   "sector_pe": 16.4,
+   "drop_pct": 47.8,
+   "sma200": 7.01,
+   "pe": 27.4,
+   "sector_pe": 16.5,
    "fcf": 187500000.0,
    "checks": {
     "drop": true,
@@ -688,12 +715,12 @@
    "ticker": "CSC.AX",
    "name": "Capstone Copper",
    "sector": "Materials",
-   "price": 9.5,
+   "price": 9.64,
    "high52": 17.54,
-   "drop_pct": 45.8,
-   "sma200": 12.84,
-   "pe": 15.6,
-   "sector_pe": 16.4,
+   "drop_pct": 45.0,
+   "sma200": 12.83,
+   "pe": 15.8,
+   "sector_pe": 16.5,
    "fcf": 255879376.0,
    "checks": {
     "drop": true,
@@ -703,7 +730,7 @@
    },
    "score": 3,
    "a_checks": {
-    "bounce": true
+    "bounce": false
    },
    "a_pick": false,
    "win_chance": 50
@@ -712,11 +739,11 @@
    "ticker": "ARB.AX",
    "name": "ARB Corporation",
    "sector": "Consumer Discretionary",
-   "price": 18.75,
+   "price": 18.93,
    "high52": 31.38,
-   "drop_pct": 40.2,
-   "sma200": 18.37,
-   "pe": 16.9,
+   "drop_pct": 39.7,
+   "sma200": 18.36,
+   "pe": 17.1,
    "sector_pe": 22.3,
    "fcf": 64307376.0,
    "checks": {
@@ -730,17 +757,17 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 55
+   "win_chance": 54
   },
   {
    "ticker": "NWL.AX",
    "name": "Netwealth Group",
    "sector": "Financials",
-   "price": 16.96,
+   "price": 16.93,
    "high52": 26.37,
-   "drop_pct": 35.7,
-   "sma200": 20.51,
-   "pe": 67.8,
+   "drop_pct": 35.8,
+   "sma200": 20.49,
+   "pe": 67.7,
    "sector_pe": 19.4,
    "fcf": 100967376.0,
    "checks": {
@@ -754,7 +781,7 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 53
+   "win_chance": 52
   },
   {
    "ticker": "TAH.AX",
@@ -778,18 +805,18 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 53
+   "win_chance": 52
   },
   {
    "ticker": "SGM.AX",
    "name": "Sims Metal",
    "sector": "Materials",
-   "price": 20.18,
+   "price": 20.12,
    "high52": 29.74,
-   "drop_pct": 32.1,
+   "drop_pct": 32.3,
    "sma200": 22.95,
    "pe": 16.1,
-   "sector_pe": 16.4,
+   "sector_pe": 16.5,
    "fcf": 184137504.0,
    "checks": {
     "drop": true,
@@ -810,59 +837,11 @@
    "sector": "Materials",
    "price": 2.0,
    "high52": 2.94,
-   "drop_pct": 32.0,
+   "drop_pct": 31.9,
    "sma200": 2.07,
    "pe": 22.2,
-   "sector_pe": 16.4,
+   "sector_pe": 16.5,
    "fcf": 51930000.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": false,
-   "win_chance": 54
-  },
-  {
-   "ticker": "EVN.AX",
-   "name": "Evolution Mining",
-   "sector": "Materials",
-   "price": 12.3,
-   "high52": 17.22,
-   "drop_pct": 28.6,
-   "sma200": 12.61,
-   "pe": 16.8,
-   "sector_pe": 16.4,
-   "fcf": 1164743040.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": false,
-   "win_chance": 55
-  },
-  {
-   "ticker": "PNI.AX",
-   "name": "Pinnacle Investment Management",
-   "sector": "Financials",
-   "price": 13.92,
-   "high52": 18.91,
-   "drop_pct": 26.4,
-   "sma200": 15.3,
-   "pe": 17.8,
-   "sector_pe": 19.4,
-   "fcf": 26396000.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -880,12 +859,12 @@
    "ticker": "BPT.AX",
    "name": "Beach Energy",
    "sector": "Energy",
-   "price": 0.96,
+   "price": 0.94,
    "high52": 1.29,
-   "drop_pct": 25.6,
+   "drop_pct": 27.1,
    "sma200": 0.96,
-   "pe": 8.0,
-   "sector_pe": 20.5,
+   "pe": 7.8,
+   "sector_pe": 20.6,
    "fcf": -154062496.0,
    "checks": {
     "drop": true,
@@ -898,18 +877,66 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 56
+   "win_chance": 55
+  },
+  {
+   "ticker": "PNI.AX",
+   "name": "Pinnacle Investment Management",
+   "sector": "Financials",
+   "price": 13.96,
+   "high52": 18.91,
+   "drop_pct": 26.2,
+   "sma200": 15.31,
+   "pe": 17.9,
+   "sector_pe": 19.4,
+   "fcf": 26396000.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": false,
+   "win_chance": 53
+  },
+  {
+   "ticker": "ALD.AX",
+   "name": "Ampol",
+   "sector": "Energy",
+   "price": 33.77,
+   "high52": 44.84,
+   "drop_pct": 24.7,
+   "sma200": 36.21,
+   "pe": 5.2,
+   "sector_pe": 20.6,
+   "fcf": -136337504.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": false
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 53
   },
   {
    "ticker": "RSG.AX",
    "name": "Resolute Mining",
    "sector": "Materials",
-   "price": 1.23,
+   "price": 1.26,
    "high52": 1.64,
-   "drop_pct": 25.3,
+   "drop_pct": 23.2,
    "sma200": 1.2,
-   "pe": 8.8,
-   "sector_pe": 16.4,
+   "pe": 9.0,
+   "sector_pe": 16.5,
    "fcf": 213120992.0,
    "checks": {
     "drop": true,
@@ -928,12 +955,12 @@
    "ticker": "WGX.AX",
    "name": "Westgold Resources",
    "sector": "Materials",
-   "price": 5.93,
+   "price": 6.14,
    "high52": 7.91,
-   "drop_pct": 25.0,
+   "drop_pct": 22.3,
    "sma200": 5.43,
-   "pe": 12.6,
-   "sector_pe": 16.4,
+   "pe": 13.1,
+   "sector_pe": 16.5,
    "fcf": 560522112.0,
    "checks": {
     "drop": true,
@@ -946,90 +973,18 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 56
-  },
-  {
-   "ticker": "ALD.AX",
-   "name": "Ampol",
-   "sector": "Energy",
-   "price": 33.99,
-   "high52": 44.84,
-   "drop_pct": 24.2,
-   "sma200": 36.19,
-   "pe": 5.3,
-   "sector_pe": 20.5,
-   "fcf": -136337504.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": false
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": false,
-   "win_chance": 54
-  },
-  {
-   "ticker": "SFR.AX",
-   "name": "Sandfire Resources",
-   "sector": "Materials",
-   "price": 18.88,
-   "high52": 23.78,
-   "drop_pct": 20.6,
-   "sma200": 19.19,
-   "pe": 16.7,
-   "sector_pe": 16.4,
-   "fcf": 411615008.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": false,
-   "win_chance": 56
-  },
-  {
-   "ticker": "JBH.AX",
-   "name": "JB Hi-Fi",
-   "sector": "Consumer Discretionary",
-   "price": 73.39,
-   "high52": 92.13,
-   "drop_pct": 20.3,
-   "sma200": 73.26,
-   "pe": 16.3,
-   "sector_pe": 22.3,
-   "fcf": 550600000.0,
-   "checks": {
-    "drop": true,
-    "below_sma": false,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": false,
-   "win_chance": 56
+   "win_chance": 57
   },
   {
    "ticker": "VNT.AX",
    "name": "Ventia Services Group",
    "sector": "Industrials",
-   "price": 5.37,
+   "price": 5.31,
    "high52": 6.62,
-   "drop_pct": 18.9,
+   "drop_pct": 19.8,
    "sma200": 5.64,
-   "pe": 16.8,
-   "sector_pe": 23.4,
+   "pe": 16.6,
+   "sector_pe": 23.5,
    "fcf": 228215504.0,
    "checks": {
     "drop": false,
@@ -1042,18 +997,18 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 55
+   "win_chance": 54
   },
   {
    "ticker": "DRR.AX",
    "name": "Deterra Royalties",
    "sector": "Materials",
-   "price": 3.79,
+   "price": 3.83,
    "high52": 4.59,
-   "drop_pct": 17.5,
+   "drop_pct": 16.6,
    "sma200": 4.09,
-   "pe": 12.2,
-   "sector_pe": 16.4,
+   "pe": 12.4,
+   "sector_pe": 16.5,
    "fcf": 258692992.0,
    "checks": {
     "drop": false,
@@ -1077,7 +1032,7 @@
    "drop_pct": 13.3,
    "sma200": 2.91,
    "pe": 13.2,
-   "sector_pe": 33.9,
+   "sector_pe": 34.0,
    "fcf": 327587488.0,
    "checks": {
     "drop": false,
@@ -1090,23 +1045,47 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 56
+   "win_chance": 55
+  },
+  {
+   "ticker": "AZJ.AX",
+   "name": "Aurizon",
+   "sector": "Industrials",
+   "price": 3.9,
+   "high52": 4.26,
+   "drop_pct": 8.4,
+   "sma200": 3.92,
+   "pe": 18.6,
+   "sector_pe": 23.5,
+   "fcf": 286624992.0,
+   "checks": {
+    "drop": false,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 57
   }
  ],
  "benchmarks": {
   "STW.AX": {
    "name": "ASX 200",
-   "price": 80.41,
-   "drop_pct": 2.1
+   "price": 80.97,
+   "drop_pct": 1.4
   },
   "SFY.AX": {
    "name": "ASX 50",
-   "price": 78.29,
-   "drop_pct": 2.9
+   "price": 78.74,
+   "drop_pct": 2.3
   },
   "ISO.AX": {
    "name": "Small Ords",
-   "price": 4.86,
+   "price": 0,
    "drop_pct": 17.3
   }
  }
