@@ -3,8 +3,8 @@
  "market": "asx",
  "market_name": "ASX 200",
  "currency": "A$",
- "generated": "2026-12-24T14:56+00:00",
- "universe_size": 188,
+ "generated": "2026-12-25T14:53+00:00",
+ "universe_size": 192,
  "rules": {
   "min_drop_pct": 20.0,
   "sma_days": 200,
@@ -30,10 +30,10 @@
   "max_hold_days": 730
  },
  "counts": {
-  "drop": 67,
-  "below_sma": 70,
-  "cheap": 63,
-  "quality": 132
+  "drop": 68,
+  "below_sma": 72,
+  "cheap": 64,
+  "quality": 135
  },
  "a_picks": 14,
  "ranking": {
@@ -210,7 +210,7 @@
    "win_chance": 55,
    "new_today": false,
    "last_signal": "2026-12-07",
-   "a_bought_today": true
+   "a_bought_today": false
   },
   {
    "ticker": "FLT.AX",
@@ -220,7 +220,7 @@
    "high52": 15.83,
    "drop_pct": 29.9,
    "sma200": 11.17,
-   "pe": 16.1,
+   "pe": 15.9,
    "sector_pe": 22.3,
    "fcf": 130659128.0,
    "checks": {
@@ -383,7 +383,7 @@
    "drop_pct": 34.0,
    "sma200": 20.91,
    "pe": 17.8,
-   "sector_pe": 23.5,
+   "sector_pe": 23.3,
    "fcf": 277524992.0,
    "checks": {
     "drop": true,
@@ -545,7 +545,7 @@
    "drop_pct": 73.2,
    "sma200": 1.18,
    "pe": 2.0,
-   "sector_pe": 19.4,
+   "sector_pe": 19.8,
    "fcf": 404581760.0,
    "checks": {
     "drop": true,
@@ -768,7 +768,7 @@
    "drop_pct": 35.8,
    "sma200": 20.49,
    "pe": 67.7,
-   "sector_pe": 19.4,
+   "sector_pe": 19.8,
    "fcf": 100967376.0,
    "checks": {
     "drop": true,
@@ -888,7 +888,7 @@
    "drop_pct": 26.2,
    "sma200": 15.31,
    "pe": 17.9,
-   "sector_pe": 19.4,
+   "sector_pe": 19.8,
    "fcf": 26396000.0,
    "checks": {
     "drop": true,
@@ -984,7 +984,7 @@
    "drop_pct": 19.8,
    "sma200": 5.64,
    "pe": 16.6,
-   "sector_pe": 23.5,
+   "sector_pe": 23.3,
    "fcf": 228215504.0,
    "checks": {
     "drop": false,
@@ -1056,7 +1056,7 @@
    "drop_pct": 8.4,
    "sma200": 3.92,
    "pe": 18.6,
-   "sector_pe": 23.5,
+   "sector_pe": 23.3,
    "fcf": 286624992.0,
    "checks": {
     "drop": false,
@@ -1085,8 +1085,8 @@
   },
   "ISO.AX": {
    "name": "Small Ords",
-   "price": 0,
-   "drop_pct": 17.3
+   "price": 4.88,
+   "drop_pct": 16.9
   }
  }
 }

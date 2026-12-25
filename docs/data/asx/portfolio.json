@@ -17,8 +17,8 @@
      "return_pct": 3.65
     },
     "ISO.AX": {
-     "value": 109459.46,
-     "return_pct": 9.46
+     "value": 109909.91,
+     "return_pct": 9.91
     }
    },
    "positions": [
@@ -218,8 +218,8 @@
      "return_pct": 3.65
     },
     "ISO.AX": {
-     "value": 109459.46,
-     "return_pct": 9.46
+     "value": 109909.91,
+     "return_pct": 9.91
     }
    },
    "positions": [
@@ -687,13 +687,13 @@
    "fixed_bench": {
     "STW.AX": 105101.25,
     "SFY.AX": 103646.17,
-    "ISO.AX": 109459.46
+    "ISO.AX": 109909.91
    },
    "rules_value": 115308.76,
    "rules_bench": {
     "STW.AX": 105101.25,
     "SFY.AX": 103646.17,
-    "ISO.AX": 109459.46
+    "ISO.AX": 109909.91
    }
   }
  ],
