@@ -3,7 +3,7 @@
  "market": "us",
  "market_name": "S&P 500",
  "currency": "US$",
- "generated": "2026-12-25T02:43+00:00",
+ "generated": "2026-12-26T02:27+00:00",
  "universe_size": 500,
  "rules": {
   "min_drop_pct": 20.0,
@@ -32,10 +32,10 @@
  "counts": {
   "drop": 165,
   "below_sma": 200,
-  "cheap": 155,
-  "quality": 376
+  "cheap": 164,
+  "quality": 395
  },
- "a_picks": 29,
+ "a_picks": 30,
  "ranking": {
   "by": "chance of profit",
   "base_rate_pct": 61.2,
@@ -86,7 +86,7 @@
    "drop_pct": 37.3,
    "sma200": 809.89,
    "pe": 6.9,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 47328374784.0,
    "checks": {
     "drop": true,
@@ -105,6 +105,33 @@
    "a_bought_today": false
   },
   {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "price": 220.35,
+   "high52": 483.35,
+   "drop_pct": 54.4,
+   "sma200": 339.6,
+   "pe": 25.3,
+   "sector_pe": 30.6,
+   "fcf": 600952640.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 67,
+   "new_today": false,
+   "last_signal": null,
+   "a_bought_today": false
+  },
+  {
    "ticker": "SNDK",
    "name": "Sandisk",
    "sector": "Information Technology",
@@ -112,8 +139,8 @@
    "high52": 291.88,
    "drop_pct": 70.0,
    "sma200": 162.22,
-   "pe": 5.9,
-   "sector_pe": 26.5,
+   "pe": 5.6,
+   "sector_pe": 30.6,
    "fcf": 11241124864.0,
    "checks": {
     "drop": true,
@@ -141,7 +168,7 @@
    "drop_pct": 51.7,
    "sma200": 427.64,
    "pe": 12.7,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 2729499904.0,
    "checks": {
     "drop": true,
@@ -167,8 +194,8 @@
    "high52": 587.59,
    "drop_pct": 37.1,
    "sma200": 371.16,
-   "pe": 15.4,
-   "sector_pe": 26.5,
+   "pe": 15.6,
+   "sector_pe": 30.6,
    "fcf": 5141374976.0,
    "checks": {
     "drop": true,
@@ -187,6 +214,33 @@
    "a_bought_today": false
   },
   {
+   "ticker": "JBL",
+   "name": "Jabil",
+   "sector": "Information Technology",
+   "price": 300.94,
+   "high52": 385.43,
+   "drop_pct": 21.9,
+   "sma200": 308.11,
+   "pe": 24.5,
+   "sector_pe": 30.6,
+   "fcf": 1470499968.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 65,
+   "new_today": false,
+   "last_signal": "2026-12-02",
+   "a_bought_today": false
+  },
+  {
    "ticker": "FICO",
    "name": "Fair Isaac",
    "sector": "Information Technology",
@@ -194,8 +248,8 @@
    "high52": 1771.69,
    "drop_pct": 64.1,
    "sma200": 982.71,
-   "pe": 17.1,
-   "sector_pe": 26.5,
+   "pe": 17.5,
+   "sector_pe": 30.6,
    "fcf": 843796608.0,
    "checks": {
     "drop": true,
@@ -215,6 +269,33 @@
    "a_bought_today": false
   },
   {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "sector": "Information Technology",
+   "price": 297.52,
+   "high52": 721.14,
+   "drop_pct": 58.7,
+   "sma200": 441.86,
+   "pe": 23.6,
+   "sector_pe": 30.6,
+   "fcf": 2394249984.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 63,
+   "new_today": false,
+   "last_signal": "2026-12-02",
+   "a_bought_today": false
+  },
+  {
    "ticker": "NVDA",
    "name": "Nvidia",
    "sector": "Information Technology",
@@ -223,7 +304,7 @@
    "drop_pct": 40.6,
    "sma200": 197.56,
    "pe": 15.2,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 77337624576.0,
    "checks": {
     "drop": true,
@@ -249,7 +330,7 @@
    "high52": 942.76,
    "drop_pct": 26.8,
    "sma200": 764.56,
-   "pe": 19.8,
+   "pe": 20.0,
    "sector_pe": 26.1,
    "fcf": 1285164672.0,
    "checks": {
@@ -331,7 +412,7 @@
    "drop_pct": 33.4,
    "sma200": 171.52,
    "pe": 13.0,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 9107125248.0,
    "checks": {
     "drop": true,
@@ -384,8 +465,8 @@
    "high52": 301.27,
    "drop_pct": 41.5,
    "sma200": 201.97,
-   "pe": 21.2,
-   "sector_pe": 26.5,
+   "pe": 21.4,
+   "sector_pe": 30.6,
    "fcf": 1077864576.0,
    "checks": {
     "drop": true,
@@ -465,7 +546,7 @@
    "high52": 570.79,
    "drop_pct": 37.5,
    "sma200": 435.77,
-   "pe": 16.1,
+   "pe": 16.0,
    "sector_pe": 26.1,
    "fcf": 366750016.0,
    "checks": {
@@ -539,6 +620,33 @@
    "a_bought_today": false
   },
   {
+   "ticker": "ADSK",
+   "name": "Autodesk",
+   "sector": "Information Technology",
+   "price": 218.67,
+   "high52": 301.23,
+   "drop_pct": 27.4,
+   "sma200": 233.24,
+   "pe": 24.8,
+   "sector_pe": 30.6,
+   "fcf": 3178249984.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 59,
+   "new_today": false,
+   "last_signal": "2026-12-16",
+   "a_bought_today": false
+  },
+  {
    "ticker": "CVS",
    "name": "CVS Health",
    "sector": "Health Care",
@@ -547,7 +655,7 @@
    "drop_pct": 26.3,
    "sma200": 88.9,
    "pe": 9.3,
-   "sector_pe": 33.7,
+   "sector_pe": 32.1,
    "fcf": 11826124800.0,
    "checks": {
     "drop": true,
@@ -574,7 +682,7 @@
    "drop_pct": 25.5,
    "sma200": 164.84,
    "pe": 21.5,
-   "sector_pe": 33.7,
+   "sector_pe": 32.1,
    "fcf": 573700352.0,
    "checks": {
     "drop": true,
@@ -654,7 +762,7 @@
    "high52": 138.6,
    "drop_pct": 20.1,
    "sma200": 119.0,
-   "pe": 7.8,
+   "pe": 7.9,
    "sector_pe": 21.5,
    "fcf": 1589750016.0,
    "checks": {
@@ -708,7 +816,7 @@
    "high52": 120.94,
    "drop_pct": 36.9,
    "sma200": 93.69,
-   "pe": 9.9,
+   "pe": 10.2,
    "sector_pe": 20.1,
    "fcf": 815705728.0,
    "checks": {
@@ -763,7 +871,7 @@
    "drop_pct": 31.5,
    "sma200": 183.2,
    "pe": 12.5,
-   "sector_pe": 33.7,
+   "sector_pe": 32.1,
    "fcf": 905084352.0,
    "checks": {
     "drop": true,
@@ -817,7 +925,7 @@
    "drop_pct": 29.9,
    "sma200": 64.98,
    "pe": 18.9,
-   "sector_pe": 33.7,
+   "sector_pe": 32.1,
    "fcf": 240912496.0,
    "checks": {
     "drop": true,
@@ -897,8 +1005,8 @@
    "high52": 111.83,
    "drop_pct": 23.0,
    "sma200": 91.76,
-   "pe": 7.3,
-   "sector_pe": 14.0,
+   "pe": 7.4,
+   "sector_pe": 14.4,
    "fcf": 1366749952.0,
    "checks": {
     "drop": true,
@@ -924,7 +1032,7 @@
    "high52": 8097.25,
    "drop_pct": 40.0,
    "sma200": 6170.3,
-   "pe": 13.5,
+   "pe": 13.4,
    "sector_pe": 20.1,
    "fcf": 706486656.0,
    "checks": {
@@ -952,7 +1060,7 @@
    "drop_pct": 34.5,
    "sma200": 84.39,
    "pe": 14.3,
-   "sector_pe": 33.7,
+   "sector_pe": 32.1,
    "fcf": 2053124992.0,
    "checks": {
     "drop": true,
@@ -979,7 +1087,7 @@
    "drop_pct": 27.6,
    "sma200": 53.9,
    "pe": 11.6,
-   "sector_pe": 14.0,
+   "sector_pe": 14.4,
    "fcf": 2391977472.0,
    "checks": {
     "drop": true,
@@ -1006,7 +1114,7 @@
    "drop_pct": 23.0,
    "sma200": 161.29,
    "pe": 9.6,
-   "sector_pe": 14.4,
+   "sector_pe": 13.9,
    "fcf": 1490551680.0,
    "checks": {
     "drop": true,
@@ -1060,7 +1168,7 @@
    "drop_pct": 61.0,
    "sma200": 37.65,
    "pe": 3.7,
-   "sector_pe": 14.4,
+   "sector_pe": 13.9,
    "fcf": 2316499968.0,
    "checks": {
     "drop": true,
@@ -1088,7 +1196,7 @@
    "drop_pct": 52.9,
    "sma200": 203.39,
    "pe": 8.7,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 687752768.0,
    "checks": {
     "drop": true,
@@ -1114,7 +1222,7 @@
    "high52": 64.64,
    "drop_pct": 43.4,
    "sma200": 44.86,
-   "pe": 15.0,
+   "pe": 15.3,
    "sector_pe": 20.1,
    "fcf": 2107374976.0,
    "checks": {
@@ -1169,7 +1277,7 @@
    "drop_pct": 57.4,
    "sma200": 329.21,
    "pe": 16.2,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 6919499776.0,
    "checks": {
     "drop": true,
@@ -1195,8 +1303,8 @@
    "high52": 299.17,
    "drop_pct": 51.9,
    "sma200": 157.61,
-   "pe": 23.5,
-   "sector_pe": 33.7,
+   "pe": 23.0,
+   "sector_pe": 32.1,
    "fcf": 113512496.0,
    "checks": {
     "drop": true,
@@ -1250,7 +1358,7 @@
    "drop_pct": 40.6,
    "sma200": 194.84,
    "pe": 14.0,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 17157874688.0,
    "checks": {
     "drop": true,
@@ -1303,8 +1411,8 @@
    "high52": 98.65,
    "drop_pct": 52.3,
    "sma200": 49.7,
-   "pe": 19.7,
-   "sector_pe": 33.7,
+   "pe": 19.9,
+   "sector_pe": 32.1,
    "fcf": 2491875072.0,
    "checks": {
     "drop": true,
@@ -1332,7 +1440,7 @@
    "high52": 213.28,
    "drop_pct": 61.2,
    "sma200": 132.19,
-   "pe": 19.8,
+   "pe": 21.1,
    "sector_pe": 21.5,
    "fcf": 1250136064.0,
    "checks": {
@@ -1350,30 +1458,6 @@
    "win_chance": 52
   },
   {
-   "ticker": "AMAT",
-   "name": "Applied Materials",
-   "sector": "Information Technology",
-   "price": 297.52,
-   "high52": 721.14,
-   "drop_pct": 58.7,
-   "sma200": 441.86,
-   "pe": 23.7,
-   "sector_pe": 26.5,
-   "fcf": 2394249984.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 63
-  },
-  {
    "ticker": "LRCX",
    "name": "Lam Research",
    "sector": "Information Technology",
@@ -1382,7 +1466,7 @@
    "drop_pct": 58.6,
    "sma200": 278.15,
    "pe": 26.7,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 4548759552.0,
    "checks": {
     "drop": true,
@@ -1405,8 +1489,8 @@
    "high52": 254.61,
    "drop_pct": 57.9,
    "sma200": 152.4,
-   "pe": 43.4,
-   "sector_pe": 26.5,
+   "pe": 43.5,
+   "sector_pe": 30.6,
    "fcf": 870124992.0,
    "checks": {
     "drop": true,
@@ -1429,8 +1513,8 @@
    "high52": 627.0,
    "drop_pct": 57.4,
    "sma200": 400.63,
-   "pe": 46.0,
-   "sector_pe": 26.5,
+   "pe": 49.7,
+   "sector_pe": 30.6,
    "fcf": 350984128.0,
    "checks": {
     "drop": true,
@@ -1454,7 +1538,7 @@
    "drop_pct": 55.5,
    "sma200": 146.79,
    "pe": 23.5,
-   "sector_pe": 18.1,
+   "sector_pe": 17.3,
    "fcf": 811615232.0,
    "checks": {
     "drop": true,
@@ -1470,30 +1554,6 @@
    "win_chance": 61
   },
   {
-   "ticker": "TER",
-   "name": "Teradyne",
-   "sector": "Information Technology",
-   "price": 220.35,
-   "high52": 483.35,
-   "drop_pct": 54.4,
-   "sma200": 339.6,
-   "pe": 25.3,
-   "sector_pe": 26.5,
-   "fcf": 600952640.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": false,
-    "quality": true
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 67
-  },
-  {
    "ticker": "KLAC",
    "name": "KLA Corporation",
    "sector": "Information Technology",
@@ -1501,8 +1561,8 @@
    "high52": 300.91,
    "drop_pct": 53.9,
    "sma200": 180.96,
-   "pe": 34.8,
-   "sector_pe": 26.5,
+   "pe": 34.4,
+   "sector_pe": 30.6,
    "fcf": 2816840192.0,
    "checks": {
     "drop": true,
@@ -1550,7 +1610,7 @@
    "drop_pct": 51.3,
    "sma200": 147.31,
    "pe": 20.5,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": -53859749888.0,
    "checks": {
     "drop": true,
@@ -1573,7 +1633,7 @@
    "high52": 375.86,
    "drop_pct": 50.6,
    "sma200": 264.48,
-   "pe": 34.7,
+   "pe": 37.3,
    "sector_pe": 26.1,
    "fcf": 2962249984.0,
    "checks": {
@@ -1598,7 +1658,7 @@
    "drop_pct": 49.5,
    "sma200": 110.34,
    "pe": 57.7,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 5754250240.0,
    "checks": {
     "drop": true,
@@ -1622,7 +1682,7 @@
    "drop_pct": 49.2,
    "sma200": 196.78,
    "pe": 100.4,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 1574537472.0,
    "checks": {
     "drop": true,
@@ -1645,8 +1705,8 @@
    "high52": 133.93,
    "drop_pct": 48.5,
    "sma200": 82.92,
-   "pe": 40.8,
-   "sector_pe": 26.5,
+   "pe": 42.1,
+   "sector_pe": 30.6,
    "fcf": 1614162560.0,
    "checks": {
     "drop": true,
@@ -1669,8 +1729,8 @@
    "high52": 536.9,
    "drop_pct": 48.0,
    "sma200": 371.8,
-   "pe": 32.8,
-   "sector_pe": 14.0,
+   "pe": 33.0,
+   "sector_pe": 14.4,
    "fcf": 81014624.0,
    "checks": {
     "drop": true,
@@ -1686,30 +1746,6 @@
    "win_chance": 56
   },
   {
-   "ticker": "LEN",
-   "name": "Lennar",
-   "sector": "Consumer Discretionary",
-   "price": 63.16,
-   "high52": 120.62,
-   "drop_pct": 47.6,
-   "sma200": 84.18,
-   "pe": 12.1,
-   "sector_pe": 20.1,
-   "fcf": null,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": false
-   },
-   "score": 3,
-   "a_checks": {
-    "bounce": false
-   },
-   "a_pick": false,
-   "win_chance": 55
-  },
-  {
    "ticker": "FLEX",
    "name": "Flex Ltd.",
    "sector": "Information Technology",
@@ -1717,8 +1753,8 @@
    "high52": 162.07,
    "drop_pct": 47.4,
    "sma200": 105.44,
-   "pe": 30.7,
-   "sector_pe": 26.5,
+   "pe": 30.1,
+   "sector_pe": 30.6,
    "fcf": 620374976.0,
    "checks": {
     "drop": true,
@@ -1742,7 +1778,7 @@
    "drop_pct": 44.9,
    "sma200": 718.85,
    "pe": 31.5,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": 2296750080.0,
    "checks": {
     "drop": true,
@@ -1765,8 +1801,8 @@
    "high52": 50.17,
    "drop_pct": 44.8,
    "sma200": 31.49,
-   "pe": 5.8,
-   "sector_pe": 26.5,
+   "pe": 6.0,
+   "sector_pe": 30.6,
    "fcf": -8191506944.0,
    "checks": {
     "drop": true,
@@ -1838,7 +1874,7 @@
    "drop_pct": 40.8,
    "sma200": 240.44,
    "pe": 11.5,
-   "sector_pe": 26.5,
+   "sector_pe": 30.6,
    "fcf": null,
    "checks": {
     "drop": true,
@@ -1861,7 +1897,7 @@
    "high52": 64.53,
    "drop_pct": 40.1,
    "sma200": 42.07,
-   "pe": 35.8,
+   "pe": 35.5,
    "sector_pe": 26.1,
    "fcf": 555143360.0,
    "checks": {
@@ -1886,7 +1922,7 @@
    "drop_pct": 39.8,
    "sma200": 122.5,
    "pe": 19.1,
-   "sector_pe": 20.0,
+   "sector_pe": 19.8,
    "fcf": 1384625024.0,
    "checks": {
     "drop": true,
@@ -1910,7 +1946,7 @@
    "drop_pct": 39.2,
    "sma200": 76.97,
    "pe": 19.0,
-   "sector_pe": 18.1,
+   "sector_pe": 17.3,
    "fcf": 25475807232.0,
    "checks": {
     "drop": true,
@@ -1924,6 +1960,78 @@
    },
    "a_pick": false,
    "win_chance": 55
+  },
+  {
+   "ticker": "Q",
+   "name": "Qnity Electronics",
+   "sector": "Information Technology",
+   "price": 107.67,
+   "high52": 175.4,
+   "drop_pct": 38.6,
+   "sma200": 130.27,
+   "pe": 40.5,
+   "sector_pe": 30.6,
+   "fcf": 696124992.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 63
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector": "Materials",
+   "price": 51.18,
+   "high52": 79.74,
+   "drop_pct": 35.8,
+   "sma200": 63.27,
+   "pe": 21.5,
+   "sector_pe": 21.5,
+   "fcf": 1867000064.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": false,
+   "win_chance": 59
+  },
+  {
+   "ticker": "WYNN",
+   "name": "Wynn Resorts",
+   "sector": "Consumer Discretionary",
+   "price": 80.87,
+   "high52": 123.75,
+   "drop_pct": 34.7,
+   "sma200": 92.74,
+   "pe": 22.8,
+   "sector_pe": 20.1,
+   "fcf": 377973248.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": false,
+    "quality": true
+   },
+   "score": 3,
+   "a_checks": {
+    "bounce": false
+   },
+   "a_pick": false,
+   "win_chance": 60
   }
  ],
  "benchmarks": {
