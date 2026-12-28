@@ -3,7 +3,7 @@
  "market": "asx",
  "market_name": "ASX 200",
  "currency": "A$",
- "generated": "2026-12-25T14:53+00:00",
+ "generated": "2026-12-28T17:56+00:00",
  "universe_size": 192,
  "rules": {
   "min_drop_pct": 20.0,
@@ -38,18 +38,18 @@
  "a_picks": 14,
  "ranking": {
   "by": "chance of profit",
-  "base_rate_pct": 57.3,
+  "base_rate_pct": 57.4,
   "test": {
    "from": "2023-12-01",
    "to": "2026-11-30",
-   "events": 653,
+   "events": 660,
    "auc": 0.537,
-   "base_rate_pct": 51.3,
-   "top_third_pct": 55.3,
-   "bottom_third_pct": 49.3
+   "base_rate_pct": 51.8,
+   "top_third_pct": 55.9,
+   "bottom_third_pct": 50.0
   },
   "rules": "+25% / -20% / 730 days",
-  "events": 2571,
+  "events": 2577,
   "trained_to": "2026-11-30",
   "labels": {
    "drop": "Fall from 52-week high",
@@ -68,12 +68,12 @@
    "market_drop"
   ],
   "coef": [
-   -0.056671320141800714,
-   0.02129911460845386,
-   -0.04859746373808252,
-   0.07767646211648498,
-   0.0043620521896563964,
-   0.28623997511841803
+   -0.060847219540660503,
+   0.015986372200911363,
+   -0.0780258173906696,
+   0.09428486560444498,
+   0.009086943988296414,
+   0.2891685798079047
   ]
  },
  "on_sale": [
@@ -88,33 +88,6 @@
    "pe": 7.2,
    "sector_pe": 16.5,
    "fcf": 709559488.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": true,
-   "win_chance": 55,
-   "new_today": false,
-   "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "GGP.AX",
-   "name": "Greatland Resources",
-   "sector": "Materials",
-   "price": 11.41,
-   "high52": 15.23,
-   "drop_pct": 25.1,
-   "sma200": 11.64,
-   "pe": 9.1,
-   "sector_pe": 16.5,
-   "fcf": 503452000.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -193,7 +166,7 @@
    "high52": 92.12,
    "drop_pct": 20.5,
    "sma200": 73.25,
-   "pe": 16.2,
+   "pe": 16.4,
    "sector_pe": 22.3,
    "fcf": 550600000.0,
    "checks": {
@@ -240,6 +213,33 @@
    "a_bought_today": false
   },
   {
+   "ticker": "GGP.AX",
+   "name": "Greatland Resources",
+   "sector": "Materials",
+   "price": 11.41,
+   "high52": 15.23,
+   "drop_pct": 25.1,
+   "sma200": 11.64,
+   "pe": 9.1,
+   "sector_pe": 16.5,
+   "fcf": 503452000.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 54,
+   "new_today": false,
+   "last_signal": "2026-11-20",
+   "a_bought_today": false
+  },
+  {
    "ticker": "FMG.AX",
    "name": "Fortescue",
    "sector": "Materials",
@@ -264,33 +264,6 @@
    "win_chance": 53,
    "new_today": false,
    "last_signal": "2026-11-20",
-   "a_bought_today": false
-  },
-  {
-   "ticker": "PMV.AX",
-   "name": "Premier Investments",
-   "sector": "Consumer Discretionary",
-   "price": 11.27,
-   "high52": 14.12,
-   "drop_pct": 20.2,
-   "sma200": 12.22,
-   "pe": 14.1,
-   "sector_pe": 22.3,
-   "fcf": 266852496.0,
-   "checks": {
-    "drop": true,
-    "below_sma": true,
-    "cheap": true,
-    "quality": true
-   },
-   "score": 4,
-   "a_checks": {
-    "bounce": true
-   },
-   "a_pick": true,
-   "win_chance": 53,
-   "new_today": false,
-   "last_signal": "2026-12-11",
    "a_bought_today": false
   },
   {
@@ -402,6 +375,33 @@
    "a_bought_today": false
   },
   {
+   "ticker": "PMV.AX",
+   "name": "Premier Investments",
+   "sector": "Consumer Discretionary",
+   "price": 11.27,
+   "high52": 14.12,
+   "drop_pct": 20.2,
+   "sma200": 12.22,
+   "pe": 14.1,
+   "sector_pe": 22.3,
+   "fcf": 266852496.0,
+   "checks": {
+    "drop": true,
+    "below_sma": true,
+    "cheap": true,
+    "quality": true
+   },
+   "score": 4,
+   "a_checks": {
+    "bounce": true
+   },
+   "a_pick": true,
+   "win_chance": 52,
+   "new_today": false,
+   "last_signal": "2026-12-11",
+   "a_bought_today": false
+  },
+  {
    "ticker": "AAI.AX",
    "name": "Alcoa",
    "sector": "Materials",
@@ -411,7 +411,7 @@
    "sma200": 73.64,
    "pe": 6.7,
    "sector_pe": 16.5,
-   "fcf": 918625024.0,
+   "fcf": 935500032.0,
    "checks": {
     "drop": true,
     "below_sma": true,
@@ -504,7 +504,7 @@
     "bounce": true
    },
    "a_pick": true,
-   "win_chance": 51,
+   "win_chance": 50,
    "new_today": false,
    "last_signal": "2026-12-16",
    "a_bought_today": false
@@ -531,7 +531,7 @@
     "bounce": true
    },
    "a_pick": true,
-   "win_chance": 50,
+   "win_chance": 49,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
@@ -559,7 +559,7 @@
     "recovery": false
    },
    "a_pick": false,
-   "win_chance": 40,
+   "win_chance": 39,
    "new_today": false,
    "last_signal": "2026-11-20",
    "a_bought_today": false
@@ -589,7 +589,7 @@
     "recovery": true
    },
    "a_pick": false,
-   "win_chance": 48
+   "win_chance": 47
   },
   {
    "ticker": "PLS.AX",
@@ -613,7 +613,7 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 49
+   "win_chance": 48
   },
   {
    "ticker": "PXA.AX",
@@ -709,7 +709,7 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 51
+   "win_chance": 50
   },
   {
    "ticker": "CSC.AX",
@@ -805,7 +805,7 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 52
+   "win_chance": 53
   },
   {
    "ticker": "SGM.AX",
@@ -853,7 +853,7 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 54
+   "win_chance": 53
   },
   {
    "ticker": "BPT.AX",
@@ -901,7 +901,7 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 53
+   "win_chance": 52
   },
   {
    "ticker": "ALD.AX",
@@ -973,7 +973,7 @@
     "bounce": true
    },
    "a_pick": false,
-   "win_chance": 57
+   "win_chance": 56
   },
   {
    "ticker": "VNT.AX",
@@ -1069,7 +1069,7 @@
     "bounce": false
    },
    "a_pick": false,
-   "win_chance": 57
+   "win_chance": 58
   }
  ],
  "benchmarks": {
