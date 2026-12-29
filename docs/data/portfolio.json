@@ -1,281 +1,321 @@
 {
  "summary": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "start_date": "2026-11-20",
   "fixed": {
    "start": 100000.0,
-   "value": 103398.96,
-   "cash": 27977.13,
-   "return_pct": 3.4,
+   "value": 103179.32,
+   "cash": 15079.71,
+   "return_pct": 3.18,
    "bench": {
     "SPY": {
-     "value": 107309.26,
-     "return_pct": 7.31
+     "value": 107070.07,
+     "return_pct": 7.07
     },
     "QQQ": {
-     "value": 111897.45,
-     "return_pct": 11.9
+     "value": 111540.8,
+     "return_pct": 11.54
     },
     "DIA": {
-     "value": 104874.45,
-     "return_pct": 4.87
+     "value": 104780.91,
+     "return_pct": 4.78
     }
    },
    "positions": [
     {
+     "ticker": "LULU",
+     "date": "2026-12-28",
+     "buy": 99.08,
+     "now": 99.08,
+     "value": 2579.48,
+     "pct": 0.0
+    },
+    {
+     "ticker": "CRH",
+     "date": "2026-12-28",
+     "buy": 88.75,
+     "now": 88.75,
+     "value": 2579.48,
+     "pct": 0.0
+    },
+    {
+     "ticker": "DVA",
+     "date": "2026-12-28",
+     "buy": 165.46,
+     "now": 165.46,
+     "value": 2579.48,
+     "pct": 0.0
+    },
+    {
+     "ticker": "JBL",
+     "date": "2026-12-28",
+     "buy": 297.9,
+     "now": 297.9,
+     "value": 2579.48,
+     "pct": 0.0
+    },
+    {
+     "ticker": "PCAR",
+     "date": "2026-12-28",
+     "buy": 107.46,
+     "now": 107.46,
+     "value": 2579.48,
+     "pct": 0.0
+    },
+    {
      "ticker": "NVDA",
      "date": "2026-12-21",
      "buy": 141.44,
-     "now": 141.83,
-     "value": 2570.28,
-     "pct": 0.28
+     "now": 141.85,
+     "value": 2570.64,
+     "pct": 0.29
     },
     {
      "ticker": "LYB",
      "date": "2026-12-21",
      "buy": 47.3,
-     "now": 47.13,
-     "value": 2554.0,
-     "pct": -0.36
+     "now": 47.48,
+     "value": 2572.97,
+     "pct": 0.38
     },
     {
      "ticker": "QCOM",
      "date": "2026-12-21",
      "buy": 165.15,
-     "now": 164.86,
-     "value": 2558.71,
-     "pct": -0.18
+     "now": 164.41,
+     "value": 2551.73,
+     "pct": -0.45
     },
     {
      "ticker": "XYL",
      "date": "2026-12-21",
      "buy": 96.11,
-     "now": 98.51,
-     "value": 2627.22,
-     "pct": 2.5
+     "now": 98.36,
+     "value": 2623.22,
+     "pct": 2.34
     },
     {
      "ticker": "STLD",
      "date": "2026-12-21",
      "buy": 215.5,
-     "now": 222.76,
-     "value": 2649.56,
-     "pct": 3.37
+     "now": 225.33,
+     "value": 2680.13,
+     "pct": 4.56
     },
     {
      "ticker": "PODD",
      "date": "2026-12-15",
      "buy": 140.98,
-     "now": 143.9,
-     "value": 2545.46,
-     "pct": 2.07
+     "now": 143.86,
+     "value": 2544.75,
+     "pct": 2.04
     },
     {
      "ticker": "HPE",
      "date": "2026-12-15",
      "buy": 42.47,
-     "now": 50.92,
-     "value": 2990.34,
-     "pct": 19.91
+     "now": 49.92,
+     "value": 2931.61,
+     "pct": 17.56
     },
     {
      "ticker": "GEV",
      "date": "2026-12-15",
      "buy": 723.72,
-     "now": 813.74,
-     "value": 2803.98,
-     "pct": 12.44
+     "now": 816.09,
+     "value": 2812.08,
+     "pct": 12.76
     },
     {
      "ticker": "EME",
      "date": "2026-12-15",
      "buy": 641.39,
-     "now": 690.09,
-     "value": 2683.16,
-     "pct": 7.59
+     "now": 692.28,
+     "value": 2691.67,
+     "pct": 7.93
     },
     {
      "ticker": "MKC",
      "date": "2026-12-15",
      "buy": 47.88,
-     "now": 48.09,
-     "value": 2504.74,
-     "pct": 0.44
+     "now": 48.18,
+     "value": 2509.43,
+     "pct": 0.63
     },
     {
      "ticker": "TWLO",
      "date": "2026-12-07",
      "buy": 182.08,
-     "now": 176.22,
-     "value": 2424.94,
-     "pct": -3.22
+     "now": 174.23,
+     "value": 2397.55,
+     "pct": -4.31
     },
     {
      "ticker": "LII",
      "date": "2026-12-07",
      "buy": 363.87,
-     "now": 356.58,
-     "value": 2455.38,
-     "pct": -2.0
+     "now": 356.07,
+     "value": 2451.86,
+     "pct": -2.14
     },
     {
      "ticker": "ZTS",
      "date": "2026-12-07",
      "buy": 83.32,
-     "now": 84.35,
-     "value": 2536.55,
-     "pct": 1.24
+     "now": 84.33,
+     "value": 2535.95,
+     "pct": 1.21
     },
     {
      "ticker": "BA",
      "date": "2026-12-07",
      "buy": 164.99,
-     "now": 162.22,
-     "value": 2463.51,
-     "pct": -1.68
+     "now": 161.74,
+     "value": 2456.22,
+     "pct": -1.97
     },
     {
      "ticker": "HII",
      "date": "2026-12-07",
      "buy": 306.53,
-     "now": 322.18,
-     "value": 2633.5,
-     "pct": 5.11
+     "now": 319.86,
+     "value": 2614.53,
+     "pct": 4.35
     },
     {
      "ticker": "FIS",
      "date": "2026-11-30",
      "buy": 27.6,
-     "now": 25.01,
-     "value": 2287.12,
-     "pct": -9.38
+     "now": 25.16,
+     "value": 2300.84,
+     "pct": -8.84
     },
     {
      "ticker": "WDC",
      "date": "2026-11-30",
      "buy": 321.63,
-     "now": 359.77,
-     "value": 2823.27,
-     "pct": 11.86
+     "now": 358.47,
+     "value": 2813.07,
+     "pct": 11.45
     },
     {
      "ticker": "BSX",
      "date": "2026-11-30",
      "buy": 44.8,
-     "now": 47.05,
-     "value": 2650.73,
-     "pct": 5.02
+     "now": 47.04,
+     "value": 2650.17,
+     "pct": 5.0
     },
     {
      "ticker": "NKE",
      "date": "2026-11-30",
      "buy": 36.27,
-     "now": 33.29,
-     "value": 2316.6,
-     "pct": -8.22
+     "now": 33.69,
+     "value": 2344.43,
+     "pct": -7.11
     },
     {
      "ticker": "CMI",
      "date": "2026-11-30",
      "buy": 434.98,
-     "now": 456.52,
-     "value": 2648.96,
-     "pct": 4.95
+     "now": 453.15,
+     "value": 2629.4,
+     "pct": 4.18
     },
     {
      "ticker": "APTV",
      "date": "2026-11-23",
      "buy": 37.91,
-     "now": 37.58,
-     "value": 2489.04,
-     "pct": -0.87
+     "now": 37.73,
+     "value": 2498.97,
+     "pct": -0.47
     },
     {
      "ticker": "FSLR",
      "date": "2026-11-23",
      "buy": 146.53,
-     "now": 149.78,
-     "value": 2566.59,
-     "pct": 2.22
+     "now": 149.97,
+     "value": 2569.84,
+     "pct": 2.35
     },
     {
      "ticker": "CAT",
      "date": "2026-11-23",
      "buy": 547.04,
-     "now": 588.78,
-     "value": 2702.48,
-     "pct": 7.63
+     "now": 586.31,
+     "value": 2691.14,
+     "pct": 7.18
     },
     {
      "ticker": "DELL",
      "date": "2026-11-23",
      "buy": 334.91,
-     "now": 369.71,
-     "value": 2771.8,
-     "pct": 10.39
+     "now": 357.63,
+     "value": 2681.23,
+     "pct": 6.78
     },
     {
      "ticker": "MU",
      "date": "2026-11-23",
      "buy": 707.7,
-     "now": 760.19,
-     "value": 2697.13,
-     "pct": 7.42
+     "now": 746.26,
+     "value": 2647.71,
+     "pct": 5.45
     },
     {
      "ticker": "NRG",
      "date": "2026-11-20",
      "buy": 87.8,
-     "now": 109.45,
-     "value": 3116.46,
-     "pct": 24.66
+     "now": 107.72,
+     "value": 3067.2,
+     "pct": 22.69
     },
     {
      "ticker": "LVS",
      "date": "2026-11-20",
      "buy": 38.85,
-     "now": 36.61,
-     "value": 2355.86,
-     "pct": -5.77
+     "now": 36.73,
+     "value": 2363.58,
+     "pct": -5.46
     },
     {
      "ticker": "MGM",
      "date": "2026-11-20",
      "buy": 32.36,
-     "now": 33.26,
-     "value": 2569.53,
-     "pct": 2.78
+     "now": 33.33,
+     "value": 2574.94,
+     "pct": 3.0
     },
     {
      "ticker": "PNR",
      "date": "2026-11-20",
      "buy": 68.63,
-     "now": 66.57,
-     "value": 2424.96,
-     "pct": -3.0
+     "now": 66.58,
+     "value": 2425.32,
+     "pct": -2.99
     }
    ],
-   "buys": 30,
+   "buys": 35,
    "closed_count": 1,
    "win_rate": 100.0
   },
   "rules": {
    "start": 100000.0,
-   "value": 113048.64,
+   "value": 112787.33,
    "cash": 0.0,
-   "return_pct": 13.05,
+   "return_pct": 12.79,
    "bench": {
     "SPY": {
-     "value": 107309.26,
-     "return_pct": 7.31
+     "value": 107070.07,
+     "return_pct": 7.07
     },
     "QQQ": {
-     "value": 111897.45,
-     "return_pct": 11.9
+     "value": 111540.8,
+     "return_pct": 11.54
     },
     "DIA": {
-     "value": 104874.45,
-     "return_pct": 4.87
+     "value": 104780.91,
+     "return_pct": 4.78
     }
    },
    "positions": [
@@ -283,185 +323,185 @@
      "ticker": "IT",
      "date": "2026-12-17",
      "buy": 169.22,
-     "now": 175.25,
-     "value": 2139.6,
-     "pct": 3.56
+     "now": 174.64,
+     "value": 2132.15,
+     "pct": 3.2
     },
     {
      "ticker": "GL",
      "date": "2026-12-10",
      "buy": 147.82,
-     "now": 142.88,
-     "value": 3218.63,
-     "pct": -3.34
+     "now": 142.92,
+     "value": 3219.53,
+     "pct": -3.31
     },
     {
      "ticker": "OTIS",
      "date": "2026-12-08",
      "buy": 73.54,
-     "now": 71.34,
-     "value": 4850.42,
-     "pct": -2.99
+     "now": 71.36,
+     "value": 4851.78,
+     "pct": -2.96
     },
     {
      "ticker": "EQT",
      "date": "2026-12-04",
      "buy": 50.19,
-     "now": 48.75,
-     "value": 4856.55,
-     "pct": -2.87
+     "now": 46.99,
+     "value": 4681.21,
+     "pct": -6.38
     },
     {
      "ticker": "JBL",
      "date": "2026-12-02",
      "buy": 257.96,
-     "now": 300.94,
-     "value": 5833.08,
-     "pct": 16.66
+     "now": 297.9,
+     "value": 5774.15,
+     "pct": 15.48
     },
     {
      "ticker": "AMAT",
      "date": "2026-12-02",
      "buy": 336.11,
-     "now": 297.52,
-     "value": 4425.87,
-     "pct": -11.48
+     "now": 303.99,
+     "value": 4522.11,
+     "pct": -9.56
     },
     {
      "ticker": "SNDK",
      "date": "2026-12-02",
      "buy": 89.71,
-     "now": 87.46,
-     "value": 2738.87,
-     "pct": -2.5
+     "now": 87.7,
+     "value": 2746.38,
+     "pct": -2.24
     },
     {
      "ticker": "XYL",
      "date": "2026-11-23",
      "buy": 96.75,
-     "now": 98.51,
-     "value": 5090.96,
-     "pct": 1.82
+     "now": 98.36,
+     "value": 5083.2,
+     "pct": 1.66
     },
     {
      "ticker": "FICO",
      "date": "2026-11-20",
      "buy": 694.31,
-     "now": 635.17,
-     "value": 4574.11,
-     "pct": -8.52
+     "now": 640.4,
+     "value": 4611.77,
+     "pct": -7.76
     },
     {
      "ticker": "FIS",
      "date": "2026-11-20",
      "buy": 25.83,
-     "now": 25.01,
-     "value": 4841.27,
-     "pct": -3.17
+     "now": 25.16,
+     "value": 4870.31,
+     "pct": -2.59
     },
     {
      "ticker": "PODD",
      "date": "2026-11-20",
      "buy": 133.17,
-     "now": 143.9,
-     "value": 5402.87,
-     "pct": 8.06
+     "now": 143.86,
+     "value": 5401.37,
+     "pct": 8.03
     },
     {
      "ticker": "APTV",
      "date": "2026-11-20",
      "buy": 35.33,
-     "now": 37.58,
-     "value": 5318.43,
-     "pct": 6.37
+     "now": 37.73,
+     "value": 5339.65,
+     "pct": 6.79
     },
     {
      "ticker": "INTU",
      "date": "2026-11-20",
      "buy": 270.44,
-     "now": 284.41,
-     "value": 5258.28,
-     "pct": 5.17
+     "now": 279.92,
+     "value": 5175.27,
+     "pct": 3.51
     },
     {
      "ticker": "BSX",
      "date": "2026-11-20",
      "buy": 41.98,
-     "now": 47.05,
-     "value": 5603.86,
-     "pct": 12.08
+     "now": 47.04,
+     "value": 5602.67,
+     "pct": 12.05
     },
     {
      "ticker": "FSLR",
      "date": "2026-11-20",
      "buy": 137.59,
-     "now": 149.78,
-     "value": 5442.98,
-     "pct": 8.86
+     "now": 149.97,
+     "value": 5449.89,
+     "pct": 9.0
     },
     {
      "ticker": "LULU",
      "date": "2026-11-20",
      "buy": 102.62,
-     "now": 96.18,
-     "value": 4686.22,
-     "pct": -6.28
+     "now": 99.08,
+     "value": 4827.52,
+     "pct": -3.45
     },
     {
      "ticker": "CAT",
      "date": "2026-11-20",
      "buy": 510.45,
-     "now": 588.78,
-     "value": 5767.26,
-     "pct": 15.35
+     "now": 586.31,
+     "value": 5743.07,
+     "pct": 14.86
     },
     {
      "ticker": "NRG",
      "date": "2026-11-20",
      "buy": 87.8,
-     "now": 109.45,
-     "value": 6232.92,
-     "pct": 24.66
+     "now": 107.72,
+     "value": 6134.4,
+     "pct": 22.69
     },
     {
      "ticker": "NKE",
      "date": "2026-11-20",
      "buy": 32.92,
-     "now": 33.29,
-     "value": 5056.2,
-     "pct": 1.12
+     "now": 33.69,
+     "value": 5116.95,
+     "pct": 2.34
     },
     {
      "ticker": "HPE",
      "date": "2026-11-20",
      "buy": 40.91,
-     "now": 50.92,
-     "value": 6223.42,
-     "pct": 24.47
+     "now": 49.92,
+     "value": 6101.2,
+     "pct": 22.02
     },
     {
      "ticker": "CMI",
      "date": "2026-11-20",
      "buy": 403.61,
-     "now": 456.52,
-     "value": 5655.46,
-     "pct": 13.11
+     "now": 453.15,
+     "value": 5613.71,
+     "pct": 12.27
     },
     {
      "ticker": "TWLO",
      "date": "2026-11-20",
      "buy": 172.1,
-     "now": 176.22,
-     "value": 5119.7,
-     "pct": 2.39
+     "now": 174.23,
+     "value": 5061.88,
+     "pct": 1.24
     },
     {
      "ticker": "LVS",
      "date": "2026-11-20",
      "buy": 38.85,
-     "now": 36.61,
-     "value": 4711.71,
-     "pct": -5.77
+     "now": 36.73,
+     "value": 4727.16,
+     "pct": -5.46
     }
    ],
    "buys": 29,
@@ -784,9 +824,69 @@
     "QQQ": 111897.45,
     "DIA": 104874.45
    }
+  },
+  {
+   "date": "2026-12-28",
+   "fixed_value": 103179.32,
+   "fixed_bench": {
+    "SPY": 107070.07,
+    "QQQ": 111540.8,
+    "DIA": 104780.91
+   },
+   "rules_value": 112787.33,
+   "rules_bench": {
+    "SPY": 107070.07,
+    "QQQ": 111540.8,
+    "DIA": 104780.91
+   }
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-28",
+   "ticker": "PCAR",
+   "name": "Paccar",
+   "strategy": "fixed",
+   "action": "buy",
+   "price": 107.46,
+   "amount": 2579.48
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "JBL",
+   "name": "Jabil",
+   "strategy": "fixed",
+   "action": "buy",
+   "price": 297.9,
+   "amount": 2579.48
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "DVA",
+   "name": "DaVita",
+   "strategy": "fixed",
+   "action": "buy",
+   "price": 165.46,
+   "amount": 2579.48
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "CRH",
+   "name": "CRH plc",
+   "strategy": "fixed",
+   "action": "buy",
+   "price": 88.75,
+   "amount": 2579.48
+  },
+  {
+   "date": "2026-12-28",
+   "ticker": "LULU",
+   "name": "Lululemon Athletica",
+   "strategy": "fixed",
+   "action": "buy",
+   "price": 99.08,
+   "amount": 2579.48
+  },
   {
    "date": "2026-12-21",
    "ticker": "STLD",
