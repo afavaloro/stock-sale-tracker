@@ -3,8 +3,8 @@
  "market": "asx",
  "market_name": "ASX 200",
  "currency": "A$",
- "generated": "2026-12-31T15:27+00:00",
- "universe_size": 189,
+ "generated": "2027-01-01T15:55+00:00",
+ "universe_size": 192,
  "rules": {
   "min_drop_pct": 20.0,
   "sma_days": 200,
@@ -30,10 +30,10 @@
   "max_hold_days": 730
  },
  "counts": {
-  "drop": 65,
-  "below_sma": 75,
+  "drop": 66,
+  "below_sma": 77,
   "cheap": 64,
-  "quality": 133
+  "quality": 135
  },
  "a_picks": 6,
  "ranking": {
@@ -112,7 +112,7 @@
    "high52": 15.83,
    "drop_pct": 31.7,
    "sma200": 11.16,
-   "pe": 15.7,
+   "pe": 15.5,
    "sector_pe": 21.6,
    "fcf": 130659128.0,
    "checks": {
@@ -383,7 +383,7 @@
    "drop_pct": 35.7,
    "sma200": 20.85,
    "pe": 17.4,
-   "sector_pe": 23.6,
+   "sector_pe": 23.3,
    "fcf": 277524992.0,
    "checks": {
     "drop": true,
@@ -491,7 +491,7 @@
    "drop_pct": 74.3,
    "sma200": 1.17,
    "pe": 1.9,
-   "sector_pe": 19.4,
+   "sector_pe": 19.9,
    "fcf": 404581760.0,
    "checks": {
     "drop": true,
@@ -762,7 +762,7 @@
    "drop_pct": 35.2,
    "sma200": 20.43,
    "pe": 68.3,
-   "sector_pe": 19.4,
+   "sector_pe": 19.9,
    "fcf": 100967376.0,
    "checks": {
     "drop": true,
@@ -930,7 +930,7 @@
    "drop_pct": 25.7,
    "sma200": 15.32,
    "pe": 18.0,
-   "sector_pe": 19.4,
+   "sector_pe": 19.9,
    "fcf": 26396000.0,
    "checks": {
     "drop": true,
@@ -1050,7 +1050,7 @@
    "drop_pct": 18.6,
    "sma200": 5.64,
    "pe": 16.8,
-   "sector_pe": 23.6,
+   "sector_pe": 23.3,
    "fcf": 228215504.0,
    "checks": {
     "drop": false,
